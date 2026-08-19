@@ -1,0 +1,177 @@
+@prefix chemrof: <https://w3id.org/chemrof/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+obo:CHEBI_100147 a owl:Class ;
+    rdfs:label "nalidixic acid" .
+
+obo:CHEBI_100241 a owl:Class ;
+    rdfs:label "ciprofloxacin" .
+
+obo:CHEBI_133089 a owl:Class ;
+    rdfs:label "o-cresol hydrogen sulfate" .
+
+obo:CHEBI_133090 a owl:Class ;
+    rdfs:label "o-cresol sulfate" .
+
+obo:CHEBI_145227 a owl:Class ;
+    rdfs:label "tauroursocholic acid" .
+
+obo:CHEBI_145894 a owl:Class ;
+    rdfs:label "rubrofusarin(1-)" .
+
+obo:CHEBI_146213 a owl:Class ;
+    rdfs:label "tauroursocholate" .
+
+obo:CHEBI_15361 a owl:Class ;
+    rdfs:label "pyruvate" .
+
+obo:CHEBI_15366 a owl:Class ;
+    rdfs:label "acetic acid" .
+
+obo:CHEBI_15377 a owl:Class ;
+    rdfs:label "water" .
+
+obo:CHEBI_15428 a owl:Class ;
+    rdfs:label "glycine" .
+
+obo:CHEBI_15740 a owl:Class ;
+    rdfs:label "formate" .
+
+obo:CHEBI_15882 a owl:Class ;
+    rdfs:label "phenol" .
+
+obo:CHEBI_16134 a owl:Class ;
+    rdfs:label "ammonia" .
+
+obo:CHEBI_16150 a owl:Class ;
+    rdfs:label "benzoate" .
+
+obo:CHEBI_16189 a owl:Class ;
+    rdfs:label "sulfate" .
+
+obo:CHEBI_16234 a owl:Class ;
+    rdfs:label "hydroxide" .
+
+obo:CHEBI_16236 a owl:Class ;
+    rdfs:label "ethanol" .
+
+obo:CHEBI_17544 a owl:Class ;
+    rdfs:label "hydrogencarbonate" .
+
+obo:CHEBI_18361 a owl:Class ;
+    rdfs:label "diphosphate(4-)" .
+
+obo:CHEBI_18367 a owl:Class ;
+    rdfs:label "phosphate(3-)" .
+
+obo:CHEBI_192486 a owl:Class ;
+    rdfs:label "ciprofloxacin(1+)" .
+
+obo:CHEBI_24996 a owl:Class ;
+    rdfs:label "lactate" .
+
+obo:CHEBI_26836 a owl:Class ;
+    rdfs:label "sulfuric acid" .
+
+obo:CHEBI_28358 a owl:Class ;
+    rdfs:label "rac-lactic acid" .
+
+obo:CHEBI_28938 a owl:Class ;
+    rdfs:label "ammonium" .
+
+obo:CHEBI_28976 a owl:Class ;
+    rdfs:label "carbonic acid" .
+
+obo:CHEBI_29337 a owl:Class ;
+    rdfs:label "azanide" .
+
+obo:CHEBI_29340 a owl:Class ;
+    rdfs:label "hydridonitrate(2-)" .
+
+obo:CHEBI_29412 a owl:Class ;
+    rdfs:label "oxonium" .
+
+obo:CHEBI_29888 a owl:Class ;
+    rdfs:label "diphosphoric acid" .
+
+obo:CHEBI_30089 a owl:Class ;
+    rdfs:label "acetate" .
+
+obo:CHEBI_30746 a owl:Class ;
+    rdfs:label "benzoic acid" .
+
+obo:CHEBI_30751 a owl:Class ;
+    rdfs:label "formic acid" .
+
+obo:CHEBI_32507 a owl:Class ;
+    rdfs:label "glycinium" .
+
+obo:CHEBI_32508 a owl:Class ;
+    rdfs:label "glycinate" .
+
+obo:CHEBI_32816 a owl:Class ;
+    rdfs:label "pyruvic acid" .
+
+obo:CHEBI_33017 a owl:Class ;
+    rdfs:label "diphosphate(1-)" .
+
+obo:CHEBI_33019 a owl:Class ;
+    rdfs:label "diphosphate(3-)" .
+
+obo:CHEBI_39745 a owl:Class ;
+    rdfs:label "dihydrogenphosphate" .
+
+obo:CHEBI_41609 a owl:Class ;
+    rdfs:label "carbonate" .
+
+obo:CHEBI_43474 a owl:Class ;
+    rdfs:label "hydrogenphosphate" .
+
+obo:CHEBI_45212 a owl:Class ;
+    rdfs:label "diphosphate(2-)" .
+
+obo:CHEBI_45696 a owl:Class ;
+    rdfs:label "hydrogensulfate" .
+
+obo:CHEBI_50526 a owl:Class ;
+    rdfs:label "phenolate" .
+
+obo:CHEBI_52092 a owl:Class ;
+    rdfs:label "ethoxide" .
+
+obo:CHEBI_61302 a owl:Class ;
+    rdfs:label "cerebronic acid" .
+
+obo:CHEBI_62070 a owl:Class ;
+    rdfs:label "nalidixic acid anion" .
+
+obo:CHEBI_71010 a owl:Class ;
+    rdfs:label "tetradecasphinganine(1+)" .
+
+obo:CHEBI_71046 a owl:Class ;
+    rdfs:label "tetradecasphinganine" .
+
+obo:CHEBI_76723 a owl:Class ;
+    rdfs:label "2-hydroxytetracosanoate" .
+
+obo:CHEBI_78320 a owl:Class ;
+    rdfs:label "2-hydroxypropanoic acid" .
+
+obo:CHEBI_8908 a owl:Class ;
+    rdfs:label "rubrofusarin" .
+
+obo:RO_0018033 a owl:ObjectProperty ;
+    rdfs:label "is conjugate base of" .
+
+obo:RO_0018034 a owl:ObjectProperty ;
+    rdfs:label "is conjugate acid of" .
+
+oboInOwl:hasExactSynonym a owl:AnnotationProperty ;
+    rdfs:label "has exact synonym" .
+
+chemrof:smiles_string a owl:DatatypeProperty ;
+    rdfs:label "SMILES string" .
+
