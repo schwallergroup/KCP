@@ -32,6 +32,37 @@ from kcp.store import KcpStore
 
 VALID_OPS = ("check_consistency", "subsumption", "hierarchy_path")
 
+# HermiT classification is worst-case exponential and does not finish in a usable
+# time on taxonomies with thousands of classes (e.g. rxclass ~14k). Above this
+# many named classes the HermiT-backed ops refuse and steer to hierarchy_path,
+# which answers named-class subsumption from the asserted graph. Small cartridges
+# (chebi-mini, mini-test) stay on full OWL-DL reasoning.
+HERMIT_MAX_CLASSES = 4000
+
+
+def _class_count(store: KcpStore) -> int:
+    try:
+        result = store.query(
+            "SELECT (COUNT(DISTINCT ?c) AS ?n) WHERE "
+            "{ ?c a <http://www.w3.org/2002/07/owl#Class> }"
+        )
+        return int((result.bindings[0].get("n") or {}).get("value") or 0)
+    except Exception:  # noqa: BLE001
+        return 0
+
+
+def _too_large_for_hermit(store: KcpStore, op: str) -> dict[str, Any] | None:
+    n = _class_count(store)
+    if n <= HERMIT_MAX_CLASSES:
+        return None
+    return err(
+        "cartridge_too_large",
+        f"This cartridge has {n} classes; OWL-DL '{op}' via HermiT is "
+        "impractical here. For named-class subsumption use op 'hierarchy_path' "
+        "(args {sub, sup}), which returns the asserted rdfs:subClassOf witness "
+        "path and hop_count without full classification.",
+    )
+
 
 def _op_check_consistency(
     store: KcpStore,
@@ -39,6 +70,9 @@ def _op_check_consistency(
     args: dict[str, Any],
 ) -> dict[str, Any]:
     del args  # graph? reserved for later scoped checks
+    too_large = _too_large_for_hermit(store, "check_consistency")
+    if too_large is not None:
+        return too_large
     snapshot = classify_cartridge(cartridge)
     if snapshot.consistent:
         materialize_inferred(store, snapshot)
@@ -59,6 +93,9 @@ def _op_subsumption(
         return err("bad_request", "args.sub must be a non-empty string (IRI or prefix:local)")
     if not isinstance(sup, str) or not sup.strip():
         return err("bad_request", "args.sup must be a non-empty string (IRI or prefix:local)")
+    too_large = _too_large_for_hermit(store, "subsumption")
+    if too_large is not None:
+        return too_large
     try:
         entailed, snapshot = check_subsumption(cartridge, sub, sup)
     except ValueError as exc:

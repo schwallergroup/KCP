@@ -61,9 +61,8 @@ MODELS = {
 }
 
 # group -> (cartridge dir name, suite dir name, hop_count filter or None).
+# Acid-base multi-hop suites were dropped (not chemically meaningful); rxclass only.
 GROUPS = {
-    "acidbase_2hop": ("chebi-acidbase", "acidbase_multihop_2", None),
-    "acidbase_3hop": ("chebi-acidbase", "acidbase_multihop_3", None),
     "rxclass_2hop": ("rxclass-core", "rxclass_multihop", 2),
     "rxclass_3hop": ("rxclass-core", "rxclass_multihop", 3),
 }

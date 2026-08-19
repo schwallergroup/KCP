@@ -20,6 +20,13 @@ from kcp.eval.paths import cartridge_path, tasks_dir
 from kcp.eval.scoring import canonical_grounding_iri, score_task as _score_task_impl, validate_task
 from kcp.server import ACCESS_MODE_TOOLS
 
+# Nudge a tool-happy model to commit to an answer once its step budget is spent,
+# rather than recording an empty max_steps_exceeded (mirrors the cartridge baseline).
+_FORCE_FINAL = (
+    "Step budget exhausted. Answer the question now from what you already have, "
+    'as JSON: {"final_answer": "...", "grounding_iris": ["..."]}.'
+)
+
 
 def load_tasks(path: str | Path, *, validate: bool = True) -> list[dict[str, Any]]:
     p = Path(path)
@@ -230,6 +237,50 @@ def run_agent_task(
                 "tool_latency_s": {k: sum(v) for k, v in tool_latency.items()},
             },
         )
+
+    # Budget spent on tools without a final answer: one forced no-tools
+    # completion to extract the answer the model already has.
+    def _subject_exists_final(iri: str) -> bool:
+        for candidate in {iri, canonical_grounding_iri(iri)}:
+            if not candidate.startswith("http"):
+                continue
+            try:
+                ask = "ASK { GRAPH ?g { <%s> ?p ?o } }" % candidate.replace(">", "\\>")
+                if dispatcher.store.query(ask).boolean:
+                    return True
+            except Exception:  # noqa: BLE001
+                continue
+        return False
+
+    try:
+        messages.append({"role": "user", "content": _FORCE_FINAL})
+        resp = backbone.complete(messages, None)
+        tokens_in += resp.tokens_in
+        tokens_out += resp.tokens_out
+        meta_extra["latency_s"] = float(meta_extra.get("latency_s", 0.0)) + float(
+            resp.latency_s or 0.0
+        )
+        meta_extra["forced_final"] = True
+        parsed = parse_final_answer(resp.content) or {}
+        answer_text = str(parsed.get("final_answer") or resp.content or "").strip()
+        if answer_text:
+            meta_extra["wall_clock_s"] = time.perf_counter() - t_wall0
+            meta_extra["tool_latency_s"] = {k: sum(v) for k, v in tool_latency.items()}
+            return _score_task(
+                task,
+                {"final_answer": answer_text,
+                 "grounding_iris": parsed.get("grounding_iris") or []},
+                tool_calls=n_calls,
+                tokens_in=tokens_in,
+                tokens_out=tokens_out,
+                domain=domain,
+                access_mode=access_mode,
+                backbone_policy=backbone_policy,
+                subject_exists=_subject_exists_final,
+                extra=meta_extra,
+            )
+    except Exception:  # noqa: BLE001
+        pass
 
     return TaskRecord(
         task_id=str(task["id"]),

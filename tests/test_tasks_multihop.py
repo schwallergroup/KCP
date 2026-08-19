@@ -1,12 +1,11 @@
 """Multi-hop chemistry suites: witness depth, fairness, graders, generation.
 
-Default-tier tests use the tiny chebi-acidbase / chebi-mini cartridges and small
-synthetic stores. The rxclass-core suite (5MB graph) is exercised under `slow`.
+Default-tier tests use the tiny chebi-mini cartridge and small synthetic stores.
+The rxclass-core suite (5MB graph) is exercised under `slow`.
 """
 
 from __future__ import annotations
 
-import importlib.util
 import json
 from pathlib import Path
 
@@ -25,7 +24,6 @@ from kcp.store import GRAPH_ABOX, KcpStore
 from kcp.tools.reason import VALID_OPS
 
 ROOT = Path(__file__).resolve().parents[1]
-ACIDBASE = ROOT / "cartridges" / "chebi-acidbase"
 CHEBI_MINI = ROOT / "cartridges" / "chebi-mini"
 RXCLASS = ROOT / "cartridges" / "rxclass-core"
 TASKS = ROOT / "evals" / "tasks"
@@ -38,61 +36,6 @@ def _load_suite(name: str) -> list[dict]:
         for line in path.read_text(encoding="utf-8").splitlines()
         if line.strip() and not line.startswith("#")
     ]
-
-
-def _load_generator(fname: str):
-    path = ROOT / "scripts" / fname
-    spec = importlib.util.spec_from_file_location(fname[:-3], path)
-    assert spec and spec.loader
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-    return mod
-
-
-# --- acid-base suites (tiny cartridge, default tier) -----------------------
-
-
-def test_acidbase_multihop_suites_validate() -> None:
-    store = KcpStore.from_cartridge(load_cartridge(ACIDBASE))
-    for depth in (2, 3):
-        tasks = _load_suite(f"acidbase_multihop_{depth}")
-        errors = validate_task_suite(tasks, store=store, fair_questions=True)
-        assert errors == [], errors
-        assert all(t["hop_count"] == depth for t in tasks)
-
-
-def test_acidbase_suite_sizes_and_modalities() -> None:
-    two = _load_suite("acidbase_multihop_2")
-    three = _load_suite("acidbase_multihop_3")
-    # 20 forced 2-hop and 6 forced 3-hop paths, four modalities minus the four
-    # name-input variants dropped because the source name contains the answer.
-    assert len(two) == 78
-    assert len(three) == 22
-    for tasks in (two, three):
-        assert {t["modality"] for t in tasks} == {"ii", "is", "si", "ss"}
-        for t in tasks:
-            # gold form matches the declared modality's answer side
-            if t["modality"] in {"ii", "si"}:
-                assert "answer_contains" in t["expect"]
-            else:
-                assert "smiles_equals" in t["expect"]
-
-
-def test_acidbase_generation_deterministic() -> None:
-    gen = _load_generator("build_acidbase_multihop_tasks.py")
-    first = gen.build(ACIDBASE / "ontology" / "abox.ttl")
-    second = gen.build(ACIDBASE / "ontology" / "abox.ttl")
-    assert first == second
-
-
-def test_known_diphosphate_chain_is_exact_three_hop() -> None:
-    """diphosphate -> ... -> trihydrogen diphosphate is a genuine 3-hop chain."""
-    store = KcpStore.from_cartridge(load_cartridge(ACIDBASE))
-    three = _load_suite("acidbase_multihop_3")
-    row = next(t for t in three if t["source_iri"].endswith("CHEBI_18361"))
-    assert row["hop_count"] == 3
-    assert len(row["witness_iris"]) == 4
-    assert validate_multihop_witness(row, store) == []
 
 
 # --- witness logic on a synthetic store ------------------------------------

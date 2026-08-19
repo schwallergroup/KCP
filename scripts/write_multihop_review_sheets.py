@@ -20,10 +20,6 @@ TASKS = ROOT / "evals" / "tasks"
 OUT = ROOT / "project_notes" / "human_verify"
 
 SUITES = {
-    "acidbase_multihop": {
-        "dirs": ["acidbase_multihop_2", "acidbase_multihop_3"],
-        "cartridge": "chebi-acidbase",
-    },
     "rxclass_multihop": {
         "dirs": ["rxclass_multihop"],
         "cartridge": "rxclass-core",
