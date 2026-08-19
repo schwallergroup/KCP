@@ -1,0 +1,1833 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rxc: <https://kcp.dev/rxclass#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+rxc:C_1_1_10_1 rdfs:label "Secondary Amine + Heteroaryl Thioether -> Tertiary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_10 ;
+    rxc:code "1.1.10.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Thioether"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "N-substitution with Heteroaryl Thioethers (SNAr)"^^xsd:string ;
+    rxc:smirks "[C;H2;D2;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[c;H0;D3;+0:4](:[n;H0;D2;+0:5])(:[n;H0;D2;+0:6])-[S;H0;D2;+0]-[C;H3;D1;+0]>>[C;H2;D2;+0:1]-[N;H0;D3;+0:2](-[c;H0;D3;+0:4](:[n;H0;D2;+0:5]):[n;H0;D2;+0:6])-[C;H2;D2;+0:3]"^^xsd:string,
+        "[C;H2;D2;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[c;H0;D3;+0:4](:[n;H0;D2;+0:5])(:[n;H1;D2;+0:6])-[S;H0;D2;+0]-[C;H3;D1;+0]>>[C;H2;D2;+0:1]-[N;H0;D3;+0:2](-[c;H0;D3;+0:4](:[n;H0;D2;+0:5]):[n;H1;D2;+0:6])-[C;H2;D2;+0:3]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[c;H0;D3;+0:4](:[n;H0;D2;+0:5])(:[n;H0;D2;+0:6])-[S;H0;D2;+0]-[C;H3;D1;+0]>>[C;H3;D1;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:3])-[c;H0;D3;+0:4](:[n;H0;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string .
+
+rxc:C_1_1_11 rdfs:label "N-substitution with Squarate Esters"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.11"^^xsd:string .
+
+rxc:C_1_1_12 rdfs:label "Alkylation with Mannich Bases"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.12"^^xsd:string .
+
+rxc:C_1_1_13 rdfs:label "Alkylation with N-Benzyl Tertiary Amines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.13"^^xsd:string .
+
+rxc:C_1_1_14 rdfs:label "Cleavage of N-((2-oxooxazolidin-5-yl)methyl) groups"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.14"^^xsd:string .
+
+rxc:C_1_1_15 rdfs:label "Alkylation with Alpha-Halo Ketones to Beta-Amino Alcohols"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.15"^^xsd:string .
+
+rxc:C_1_1_16 rdfs:label "N-substitution with Vinyl Ethers"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.16"^^xsd:string .
+
+rxc:C_1_1_17 rdfs:label "Hydroamination of Vinyl Arenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.17"^^xsd:string .
+
+rxc:C_1_1_18 rdfs:label "N-substitution with Vinyl Thioethers"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.18"^^xsd:string .
+
+rxc:C_1_1_19 rdfs:label "N-substitution with Methyl-Heteroarenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.19"^^xsd:string .
+
+rxc:C_1_1_1_1 rdfs:label "Ammonia + Alkyl Halide/Sulfonate -> Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide/Sulfonate"^^xsd:string,
+        "Ammonia"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[N;H3;D0;+0:1].[C;H0;D3;+0:2]-[C;H2;D2;+0:3]-[Cl;H0;D1;+0]>>[C;H0;D3;+0:2]-[C;H2;D2;+0:3]-[N;H2;D1;+0:1]"^^xsd:string,
+        "[N;H3;D0;+0:1].[C;H2;D2;+0:2]-[C;H2;D2;+0:3]-[Br;H0;D1;+0]>>[C;H2;D2;+0:2]-[C;H2;D2;+0:3]-[N;H2;D1;+0:1]"^^xsd:string,
+        "[N;H3;D0;+0:1].[C;H2;D2;+0:2]-[C;H2;D2;+0:3]-[Cl;H0;D1;+0]>>[C;H2;D2;+0:2]-[C;H2;D2;+0:3]-[N;H2;D1;+0:1]"^^xsd:string .
+
+rxc:C_1_1_1_10 rdfs:label "Primary Amine + Bis(2-haloethyl)amine -> Piperazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.10"^^xsd:string ;
+    rxc:hasFunctionalGroup "Bis(2-haloethyl)amine"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H2;D2;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[N;H1;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]-[Cl;H0;D1;+0])-[Cl;H0;D1;+0]>>[C;H2;D2;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[N;H1;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]1)"^^xsd:string,
+        "[c;H0;D3;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[N;H1;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]-[Cl;H0;D1;+0])-[Cl;H0;D1;+0]>>[c;H0;D3;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[N;H1;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]1)"^^xsd:string .
+
+rxc:C_1_1_1_11 rdfs:label "Primary Amine + Bis(2-haloethyl)ether -> Morpholine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.11"^^xsd:string ;
+    rxc:hasFunctionalGroup "Bis(2-haloethyl)ether"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H0;D4;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[O;H0;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]-[Br;H0;D1;+0])-[Br;H0;D1;+0]>>[C;H0;D4;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[O;H0;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]1)"^^xsd:string,
+        "[C;H0;D4;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[O;H0;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]-[Cl;H0;D1;+0])-[Cl;H0;D1;+0]>>[C;H0;D4;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[O;H0;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]1)"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[O;H0;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]-[Br;H0;D1;+0])-[Br;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[O;H0;D2;+0:5]-[C;H2;D2;+0:6]-[C;H2;D2;+0:7]1)"^^xsd:string .
+
+rxc:C_1_1_1_12 rdfs:label "1,2-Diazetidin-3-one + Alkyl Halide -> N-Alkyl-1,2-diazetidin-3-one"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.12"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,2-Diazetidin-3-one"^^xsd:string,
+        "Alkyl Halide"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H0;D4;+0:1]-[N;H1;D2;+0:2]-[N;H0;D3;+0:3].[C;H2;D2;+0:4](-[c;H0;D3;+0:5])-[Br;H0;D1;+0]>>[C;H0;D4;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:4]-[c;H0;D3;+0:5])-[N;H0;D3;+0:3]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[N;H0;D3;+0:3].[C;H2;D2;+0:4](-[c;H0;D3;+0:5])-[Br;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:4]-[c;H0;D3;+0:5])-[N;H0;D3;+0:3]"^^xsd:string,
+        "[C;H2;D2;+0:1](-[c;H0;D3;+0:2])-[Br;H0;D1;+0].[N;H0;D3;+0:3]-[N;H1;D2;+0:4]-[C;H0;D4;+0:5]>>[N;H0;D3;+0:3]-[N;H0;D3;+0:4](-[C;H0;D4;+0:5])-[C;H2;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string .
+
+rxc:C_1_1_1_13 rdfs:label "N-Boc Secondary Amine + Alkyl Halide -> Tertiary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.13"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "N-Boc Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H2;D2;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[C;H2;D2;+0:4](-[c;H0;D3;+0:5])-[Cl;H0;D1;+0]>>[C;H2;D2;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:4]-[c;H0;D3;+0:5])-[C;H2;D2;+0:3]"^^xsd:string,
+        "[c;H0;D3;+0:1]-[C;H2;D2;+0:2]-[Cl;H0;D1;+0].[N;H1;D2;+0:3](-[C;H2;D2;+0:4])-[C;H0;D4;+0:5]>>[c;H0;D3;+0:1]-[C;H2;D2;+0:2]-[N;H0;D3;+0:3](-[C;H2;D2;+0:4])-[C;H0;D4;+0:5]"^^xsd:string,
+        "[c;H0;D3;+0:1]-[C;H2;D2;+0:2]-[Cl;H0;D1;+0].[N;H1;D2;+0:3](-[C;H2;D2;+0:4])-[C;H2;D2;+0:5]>>[c;H0;D3;+0:1]-[C;H2;D2;+0:2]-[N;H0;D3;+0:3](-[C;H2;D2;+0:4])-[C;H2;D2;+0:5]"^^xsd:string .
+
+rxc:C_1_1_1_14 rdfs:label "Sulfamide or Sulfinamide + Alkyl Halide -> N-Alkyl Sulfamide or Sulfinamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.14"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Sulfamide or Sulfinamide"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H2;D2;+0:2]-[N;H1;D2;+0:3]-[S;H0;D4;+0:4]>>[C;H2;D2;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[S;H0;D4;+0:4]"^^xsd:string .
+
+rxc:C_1_1_1_15 rdfs:label "Primary Amine + Alkyl Halide -> Tertiary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.15"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[C;H2;D2;+0:2].[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[Br;H0;D1;+0].[C;H1;D2;+0:5](-[N;H0;D3;+0](-[C;H3;D1;+0])-[C;H3;D1;+0])=[O;H0;D1;+0].[C;H2;D2;+0:6](-[C;H3;D1;+0:7])-[N;H0;D3;+0](-[C;H1;D3;+0](-[C;H3;D1;+0])-[C;H3;D1;+0])-[C;H1;D3;+0](-[C;H3;D1;+0])-[C;H3;D1;+0]>>[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[N;H0;D3;+0:1](-[C;H2;D2;+0:5]-[C;H2;D2;+0:6]-[C;H3;D1;+0:7])-[C;H2;D2;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H2;D2;+0:2].[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[Br;H0;D1;+0].[C;H3;D1;+0:5]-[N;H0;D3;+0](-[C;H3;D1;+0])-[C;H1;D2;+0]=[O;H0;D1;+0].[C;H2;D2;+0:6](-[C;H3;D1;+0:7])-[N;H0;D3;+0](-[C;H1;D3;+0](-[C;H3;D1;+0])-[C;H3;D1;+0])-[C;H1;D3;+0](-[C;H3;D1;+0])-[C;H3;D1;+0]>>[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[N;H0;D3;+0:1](-[C;H2;D2;+0:5]-[C;H2;D2;+0:6]-[C;H3;D1;+0:7])-[C;H2;D2;+0:2]"^^xsd:string .
+
+rxc:C_1_1_1_16 rdfs:label "Cyclization of N-Boc-N'-(2-Haloacetyl)ethylenediamines to Piperazin-2-ones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.16"^^xsd:string ;
+    rxc:hasFunctionalGroup "Cyclization of N-Boc-N'-(2-Haloacetyl)ethylenediamines"^^xsd:string,
+        "Piperazin-2-ones"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[N;H0;D3;+0:1](-[C;H2;D2;+0:2]-[C;H2;D2;+0:3]-[N;H1;D2;+0:4]-[C;H0;D3;+0](-[O;H0;D2;+0]-[C;H0;D4;+0](-[C;H3;D1;+0])(-[C;H3;D1;+0])-[C;H3;D1;+0])=[O;H0;D1;+0])-[C;H0;D3;+0:5]-[C;H2;D2;+0:6]-[Cl;H0;D1;+0]>>[N;H0;D3;+0:1]1(-[C;H2;D2;+0:2]-[C;H2;D2;+0:3]-[N;H1;D2;+0:4]-[C;H2;D2;+0:6]-[C;H0;D3;+0:5]1)"^^xsd:string .
+
+rxc:C_1_1_1_17 rdfs:label "Hydrazine + Alkyl Halide -> N-Alkyl Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.17"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_18 rdfs:label "Secondary Amine + Primary Amine + Haloacetyl Halide -> alpha-Amino Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.18"^^xsd:string ;
+    rxc:hasFunctionalGroup "Haloacetyl Halide"^^xsd:string,
+        "Primary Amine"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_19 rdfs:label "Hydrazone + Alkyl Halide -> N-Alkyl Hydrazone"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.19"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Hydrazone"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_2 rdfs:label "Primary Amine + Alkyl Halide/Sulfonate -> Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.2"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide/Sulfonate"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H3;D1;+0:1]-[I;H0;D1;+0].[N;H2;D1;+0:2]-[C;H0;D4;+0:3]>>[C;H3;D1;+0:1]-[N;H1;D2;+0:2]-[C;H0;D4;+0:3]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[N;H2;D1;+0:2]-[C;H1;D3;+0:3]>>[C;H3;D1;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[N;H2;D1;+0:2]-[C;H2;D2;+0:3]>>[C;H3;D1;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3]"^^xsd:string .
+
+rxc:C_1_1_1_20 rdfs:label "Primary Amine + 1,3-Dihaloalkane -> Azetidine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.20"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,3-Dihaloalkane"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_21 rdfs:label "Tertiary Amine + Alkyl Halide/Sulfonate -> Tertiary Amine (Transalkylation)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.21"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide/Sulfonate"^^xsd:string,
+        "Tertiary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_22 rdfs:label "Primary Amine + 1,5-Dihaloalkane -> Piperidine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.22"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,5-Dihaloalkane"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_23 rdfs:label "Primary Amine + 1,2-Bis(halomethyl)arene -> Isoindoline"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.23"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,2-Bis(halomethyl)arene"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_24 rdfs:label "Tetrazole + Alkyl Halide -> N-Alkyl Tetrazole"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.24"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Tetrazole"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_25 rdfs:label "1,4-Dihydropyridine + Alkoxymethyl Halide -> N-Alkoxymethyl-1,4-dihydropyridine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.25"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,4-Dihydropyridine"^^xsd:string,
+        "Alkoxymethyl Halide"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_26 rdfs:label "Secondary Amino Acid + Alpha-Halo Ketone + Secondary Amide -> N-Alkyl Imide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.26"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Halo Ketone"^^xsd:string,
+        "Secondary Amide"^^xsd:string,
+        "Secondary Amino Acid"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_27 rdfs:label "Cyclic Nitroguanidine + Alkyl Halide -> N-Alkyl Cyclic Nitroguanidine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.27"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Cyclic Nitroguanidine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_28 rdfs:label "Primary Amine + cis-1,4-Dihalo-2-butene -> 2,5-Dihydropyrrole"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.28"^^xsd:string ;
+    rxc:hasFunctionalGroup "Primary Amine"^^xsd:string,
+        "cis-1,4-Dihalo-2-butene"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_3 rdfs:label "Secondary Amine + Alkyl Halide/Sulfonate -> Tertiary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.3"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide/Sulfonate"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H0;D4;+0:2]-[N;H1;D2;+0:3]-[C;H2;D2;+0:4]>>[C;H0;D4;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[C;H2;D2;+0:4]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H1;D3;+0:2]-[N;H1;D2;+0:3]-[C;H1;D3;+0:4]>>[C;H1;D3;+0:2]-[N;H0;D3;+0:3](-[C;H1;D3;+0:4])-[C;H3;D1;+0:1]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H1;D3;+0:2]-[N;H1;D2;+0:3]-[C;H1;D3;+0:4]>>[C;H1;D3;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[C;H1;D3;+0:4]"^^xsd:string .
+
+rxc:C_1_1_1_33 rdfs:label "Secondary Amine + Haloalkyl Nitrile -> Aminoalkyl Tertiary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.33"^^xsd:string ;
+    rxc:hasFunctionalGroup "Haloalkyl Nitrile"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_34 rdfs:label "Phenol + Alkyl Halide -> Alkyl Aryl Ether"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.34"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Phenol"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_35 rdfs:label "Secondary Amine + Secondary Amine + Haloacetyl Halide -> alpha-Amino Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.35"^^xsd:string ;
+    rxc:hasFunctionalGroup "Haloacetyl Halide"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_36 rdfs:label "Secondary Amine + Alpha-Halo Malonate -> Alpha-Amino Malonate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.36"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Halo Malonate"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_37 rdfs:label "Phthalimide + Alkyl Sulfonate -> N-Alkyl Phthalimide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.37"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Sulfonate"^^xsd:string,
+        "Phthalimide"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_38 rdfs:label "N,N'-Disubstituted 1,2-Diamine + 1,2-Dihaloalkane -> Piperazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.38"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,2-Dihaloalkane"^^xsd:string,
+        "N,N'-Disubstituted 1,2-Diamine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_39 rdfs:label "Secondary Amine + Alpha-Halo Ketone -> Alpha-Amino Ketone"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.39"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Halo Ketone"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_4 rdfs:label "Tertiary Amine + Alkyl Halide/Sulfonate -> Quaternary Ammonium Salt (Menschutkin Reaction)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.4"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide/Sulfonate"^^xsd:string,
+        "Tertiary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_40 rdfs:label "Primary Amine + Alpha-Halo Ketone -> Alpha-Amino Ketone"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.40"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Halo Ketone"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_41 rdfs:label "N,N-Dialkylhydroxylamine + Alkyl Halide -> Tertiary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.41"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "N,N-Dialkylhydroxylamine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_42 rdfs:label "Secondary Amine + Alpha-Halo Carboxylic Acid -> Alpha-Amino Acid"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.42"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Halo Carboxylic Acid"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_1_1_5 rdfs:label "Amide or Imide + Alkyl Halide -> N-Alkyl Amide or Imide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.5"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Amide or Imide"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H0;D4;+0:1]-[C;H2;D2;+0:2]-[I;H0;D1;+0].[n;H1;D2;+0:3](:[c;H0;D3;+0:4]):[c;H0;D3;+0:5]>>[C;H0;D4;+0:1]-[C;H2;D2;+0:2]-[n;H0;D3;+0:3](:[c;H0;D3;+0:4]):[c;H0;D3;+0:5]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[C;H2;D2;+0:2]-[I;H0;D1;+0].[n;H1;D2;+0:3](:[c;H0;D3;+0:4]):[c;H0;D3;+0:5]>>[C;H1;D3;+0:1]-[C;H2;D2;+0:2]-[n;H0;D3;+0:3](:[c;H0;D3;+0:4]):[c;H0;D3;+0:5]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[C;H2;D2;+0:2]-[I;H0;D1;+0].[n;H1;D2;+0:3](:[c;H1;D2;+0:4]):[c;H0;D3;+0:5]>>[C;H1;D3;+0:1]-[C;H2;D2;+0:2]-[n;H0;D3;+0:3](:[c;H1;D2;+0:4]):[c;H0;D3;+0:5]"^^xsd:string .
+
+rxc:C_1_1_1_6 rdfs:label "Azide anion + Alkyl Halide/Sulfonate -> Alkyl Azide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.6"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide/Sulfonate"^^xsd:string,
+        "Azide anion"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[N;H0;D1;-1:1]=[N;H0;D2;+1:2].[C;H0;D4;+0:3]-[C;H2;D2;+0:4]-[I;H0;D1;+0]>>[C;H0;D4;+0:3]-[C;H2;D2;+0:4]-[N;H0;D2;+0:1]=[N;H0;D2;+1:2]"^^xsd:string,
+        "[N;H0;D1;-1:1]=[N;H0;D2;+1:2].[C;H1;D3;+0:3]-[C;H2;D2;+0:4]-[I;H0;D1;+0]>>[C;H1;D3;+0:3]-[C;H2;D2;+0:4]-[N;H0;D2;+0:1]=[N;H0;D2;+1:2]"^^xsd:string,
+        "[N;H0;D1;-1:1]=[N;H0;D2;+1:2].[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[I;H0;D1;+0]>>[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[N;H0;D2;+0:1]=[N;H0;D2;+1:2]"^^xsd:string .
+
+rxc:C_1_1_1_7 rdfs:label "Primary Amine + 1,4-Dihaloalkane -> Pyrrolidine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.7"^^xsd:string ;
+    rxc:hasFunctionalGroup "1,4-Dihaloalkane"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H0;D4;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[C;H2;D2;+0:5]-[C;H2;D2;+0:6]-[Br;H0;D1;+0])-[Br;H0;D1;+0]>>[C;H0;D4;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[C;H2;D2;+0:5]-[C;H2;D2;+0:6]1)"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[C;H1;D3;+0:5]-[C;H2;D2;+0:6]-[Br;H0;D1;+0])-[Br;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[C;H1;D3;+0:5]-[C;H2;D2;+0:6]1)"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H2;D1;+0:2].[C;H2;D2;+0:3](-[C;H2;D2;+0:4]-[C;H2;D2;+0:5]-[C;H2;D2;+0:6]-[Br;H0;D1;+0])-[Br;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2]1(-[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[C;H2;D2;+0:5]-[C;H2;D2;+0:6]1)"^^xsd:string .
+
+rxc:C_1_1_1_8 rdfs:label "Carbamate + Alkyl Halide -> N-Alkyl Carbamate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.8"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Carbamate"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H0;D4;+0:2]-[N;H1;D2;+0:3]-[C;H0;D3;+0:4]>>[C;H0;D4;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[C;H0;D3;+0:4]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H1;D3;+0:2]-[N;H1;D2;+0:3]-[C;H0;D3;+0:4]>>[C;H1;D3;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[C;H0;D3;+0:4]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H2;D2;+0:2]-[N;H1;D2;+0:3]-[C;H0;D3;+0:4]>>[C;H2;D2;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[C;H0;D3;+0:4]"^^xsd:string .
+
+rxc:C_1_1_1_9 rdfs:label "Sulfonamide + Alkyl Halide -> N-Alkyl Sulfonamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_1 ;
+    rxc:code "1.1.1.9"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkyl Halide"^^xsd:string,
+        "Sulfonamide"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rxc:smirks "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H0;D4;+0:2]-[N;H1;D2;+0:3]-[S;H0;D4;+0:4]>>[C;H0;D4;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[S;H0;D4;+0:4]"^^xsd:string,
+        "[C;H3;D1;+0:1]-[I;H0;D1;+0].[C;H1;D3;+0:2]-[N;H1;D2;+0:3]-[S;H0;D4;+0:4]>>[C;H1;D3;+0:2]-[N;H0;D3;+0:3](-[C;H3;D1;+0:1])-[S;H0;D4;+0:4]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[S;H0;D4;+0:2].[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[Br;H0;D1;+0]>>[C;H2;D2;+0:3]-[C;H2;D2;+0:4]-[N;H1;D2;+0:1]-[S;H0;D4;+0:2]"^^xsd:string .
+
+rxc:C_1_1_2 rdfs:label "Gabriel Synthesis"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.2"^^xsd:string .
+
+rxc:C_1_1_20 rdfs:label "Alkylation with Aziridines (Ring-opening)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.20"^^xsd:string .
+
+rxc:C_1_1_21 rdfs:label "Reductive Amination"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.21"^^xsd:string .
+
+rxc:C_1_1_22 rdfs:label "Condensation with Aldehydes to Imines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.22"^^xsd:string .
+
+rxc:C_1_1_23 rdfs:label "Hydrogenation of N-Heteroaryl Alkenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.23"^^xsd:string .
+
+rxc:C_1_1_24 rdfs:label "N-substitution with Vinyl Sulfoxides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.24"^^xsd:string .
+
+rxc:C_1_1_25 rdfs:label "N-Alkoxymethylation via Formaldehyde Condensation"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.25"^^xsd:string .
+
+rxc:C_1_1_26 rdfs:label "Alkylation with Alkyl Sulfones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.26"^^xsd:string .
+
+rxc:C_1_1_27 rdfs:label "N-cyanation with Cyanogen Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.27"^^xsd:string .
+
+rxc:C_1_1_28 rdfs:label "Alkylation with alpha-Aminonitriles"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.28"^^xsd:string .
+
+rxc:C_1_1_29 rdfs:label "Alkylation with Tertiary Amines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.29"^^xsd:string .
+
+rxc:C_1_1_3 rdfs:label "Alkylation with Epoxides (Ring-opening)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.3"^^xsd:string .
+
+rxc:C_1_1_30 rdfs:label "Alkynylation of Aryl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.30"^^xsd:string .
+
+rxc:C_1_1_31 rdfs:label "Condensation of beta-keto esters with ketones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.31"^^xsd:string .
+
+rxc:C_1_1_32 rdfs:label "Amine Exchange Reactions"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.32"^^xsd:string .
+
+rxc:C_1_1_33 rdfs:label "Alkylation with Alkyl Carboxylates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.33"^^xsd:string .
+
+rxc:C_1_1_34 rdfs:label "N-methylation via reduction of carbamates or formates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.34"^^xsd:string .
+
+rxc:C_1_1_35 rdfs:label "Cleavage of N-(4-Methoxybenzyl) Groups"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.35"^^xsd:string .
+
+rxc:C_1_1_36 rdfs:label "Alkylation with Thiiranes (Ring-opening)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.36"^^xsd:string .
+
+rxc:C_1_1_4 rdfs:label "Aza-Michael Addition (Conjugate Addition)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.4"^^xsd:string .
+
+rxc:C_1_1_40 rdfs:label "N-arylation with Aryl Sulfonates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.40"^^xsd:string .
+
+rxc:C_1_1_41 rdfs:label "Halogenation of Alcohols"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.41"^^xsd:string .
+
+rxc:C_1_1_42 rdfs:label "Cyclization of Biaryl Azides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.42"^^xsd:string .
+
+rxc:C_1_1_43 rdfs:label "Cleavage of O-Tetrahydropyranyl Hydroxamic Acids"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.43"^^xsd:string .
+
+rxc:C_1_1_44 rdfs:label "N-Silylation with Silyl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.44"^^xsd:string .
+
+rxc:C_1_1_45 rdfs:label "N-substitution with Methyl-Arenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.45"^^xsd:string .
+
+rxc:C_1_1_46 rdfs:label "Strecker Synthesis"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.46"^^xsd:string .
+
+rxc:C_1_1_47 rdfs:label "Alkylation with Carboxylic Acids"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.47"^^xsd:string .
+
+rxc:C_1_1_48 rdfs:label "Alkyl Sulfonate + Azide -> Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.48"^^xsd:string .
+
+rxc:C_1_1_5 rdfs:label "Alkylation with Alcohols"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.5"^^xsd:string .
+
+rxc:C_1_1_6 rdfs:label "Guanylation with S-alkyl isothioureas"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.6"^^xsd:string .
+
+rxc:C_1_1_7_1 rdfs:label "Primary Amine + Heteroaryl Halide -> Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_7 ;
+    rxc:code "1.1.7.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "N-substitution with Heteroaryl Halides (SNAr)"^^xsd:string ;
+    rxc:smirks "[C;H1;D3;+0:1]-[N;H2;D1;+0:2].[c;H0;D3;+0:3](:[c;H0;D3;+0:4])(:[n;H0;D2;+0:5])-[Cl;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3](:[c;H0;D3;+0:4]):[n;H0;D2;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H1;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[Cl;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[C;H1;D3;+0:2]):[n;H0;D2;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H2;D2;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[Cl;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[C;H2;D2;+0:2]):[n;H0;D2;+0:5]"^^xsd:string .
+
+rxc:C_1_1_7_2 rdfs:label "Primary Amine + Heteroaryl Dihalide + Thiol -> N,S-Disubstituted Heteroarene"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1_7 ;
+    rxc:code "1.1.7.2"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "Primary Amine"^^xsd:string,
+        "Thiol"^^xsd:string ;
+    rxc:hasMechanism "N-substitution with Heteroaryl Halides (SNAr)"^^xsd:string ;
+    rxc:smirks "[c;H0;D3;+0:1]-[S;H1;D1;+0:2].[N;H2;D1;+0:3]-[c;H0;D3;+0:4].[c;H0;D3;+0:5](:[c;H1;D2;+0:6])(:[c;H1;D2;+0:7]:[c;H0;D3;+0:8]:[c;H0;D3;+0:9](:[n;H0;D2;+0:10])-[Cl;H0;D1;+0])-[I;H0;D1;+0]>>[c;H0;D3;+0:1]-[S;H0;D2;+0:2]-[c;H0;D3;+0:5](:[c;H1;D2;+0:6]):[c;H1;D2;+0:7]:[c;H0;D3;+0:8]:[c;H0;D3;+0:9](:[n;H0;D2;+0:10])-[N;H1;D2;+0:3]-[c;H0;D3;+0:4]"^^xsd:string .
+
+rxc:C_1_1_8 rdfs:label "N-substitution with Vinyl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.8"^^xsd:string .
+
+rxc:C_1_1_9 rdfs:label "Condensation with Amide Acetals"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.9"^^xsd:string .
+
+rxc:C_1_3_10 rdfs:label "N-arylation of Cyclic Ureas"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.10"^^xsd:string .
+
+rxc:C_1_3_11 rdfs:label "N-arylation with Arylboronic Acids"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.11"^^xsd:string .
+
+rxc:C_1_3_12 rdfs:label "Amination of Halogenated Quinones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.12"^^xsd:string .
+
+rxc:C_1_3_13 rdfs:label "Amination of Squarate Esters"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.13"^^xsd:string .
+
+rxc:C_1_3_14 rdfs:label "N-arylation of Ureas"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.14"^^xsd:string .
+
+rxc:C_1_3_15 rdfs:label "Amination of Phenols"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.15"^^xsd:string .
+
+rxc:C_1_3_16 rdfs:label "Direct C-H Amination of Arenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.16"^^xsd:string .
+
+rxc:C_1_3_17 rdfs:label "Amination of Halogenated Heteroaryl-ones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.17"^^xsd:string .
+
+rxc:C_1_3_18 rdfs:label "N-arylation of Cyclic Carbamates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.18"^^xsd:string .
+
+rxc:C_1_3_19 rdfs:label "N-arylation of Lactams"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.19"^^xsd:string .
+
+rxc:C_1_3_1_1 rdfs:label "Aryl Halide/Triflate + Ammonia or equivalent"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia or equivalent"^^xsd:string,
+        "Aryl Halide/Triflate"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_1_2 rdfs:label "Aryl Halide/Triflate + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.2"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string ;
+    rxc:smirks "[C;+0:1]-[N;H2;D1;+0:2].[c;+0:4]:[c;H0;D3;+0:3](:[c;+0:5])-[F,Cl,Br,I;H0;+0]>>[C;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3](:[c;+0:4]):[c;+0:5]"^^xsd:string,
+        "[C;+0:1]-[N;H2;D1;+0:2].[c;+0:4]:[c;H0;D3;+0:3](:[c;+0:5])-[O;H0;+0]-[S;H0;+0](-[C;H0;+0](-[F;H0;+0])(-[F;H0;+0])-[F;H0;+0])(=[O;H0;+0])=[O;H0;+0]>>[C;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3](:[c;+0:4]):[c;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H1;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[Br;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[C;H1;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H1;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[Br;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[C;H1;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H1;D3;+0:2].[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[Br;H0;D1;+0]>>[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[C;H1;D3;+0:2]"^^xsd:string .
+
+rxc:C_1_3_1_3 rdfs:label "Aryl Halide/Triflate + Secondary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.3"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "Secondary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_1_4 rdfs:label "Aryl Halide/Triflate + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.4"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[Br;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[Br;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[I;H0;D1;+0]>>[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[c;H0;+0:1]-[N;H2;D1;+0:2].[c;H0;D3;+0:3]-[Cl,Br,I;H0;+0]>>[c;H0;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3]"^^xsd:string,
+        "[c;H0;+0:1]-[N;H2;D1;+0:2].[c;H0;D3;+0:3]-[O;H0;+0]-[S;H0;+0](-[C;H0;+0](-[F;H0;+0])(-[F;H0;+0])-[F;H0;+0])(=[O;H0;+0])=[O;H0;+0]>>[c;H0;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3]"^^xsd:string .
+
+rxc:C_1_3_1_5 rdfs:label "Aryl Halide/Triflate + Secondary Aryl or Mixed Alkyl/Aryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.5"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "Secondary Aryl or Mixed Alkyl/Aryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_1_6 rdfs:label "Aryl Halide/Triflate + Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.6"^^xsd:string ;
+    rxc:hasFunctionalGroup "Amide"^^xsd:string,
+        "Aryl Halide/Triflate"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_1_7 rdfs:label "Aryl Halide/Triflate + Carbamate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.7"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "Carbamate"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_1_8 rdfs:label "Aryl Halide/Triflate + Sulfonamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.8"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "Sulfonamide"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_1_9 rdfs:label "Aryl Halide/Triflate + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_1 ;
+    rxc:code "1.3.1.9"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide/Triflate"^^xsd:string,
+        "N-Heterocycle"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_2 rdfs:label "Ullmann Condensation"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.2"^^xsd:string ;
+    rxc:hasMechanism "Ullmann Condensation"^^xsd:string .
+
+rxc:C_1_3_20 rdfs:label "N-arylation of Amides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.20"^^xsd:string .
+
+rxc:C_1_3_21 rdfs:label "N-arylation of Sulfonamides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.21"^^xsd:string .
+
+rxc:C_1_3_22 rdfs:label "Azidation of Aryl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.22"^^xsd:string .
+
+rxc:C_1_3_23 rdfs:label "Amination of Heteroaryl N-oxides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.23"^^xsd:string .
+
+rxc:C_1_3_24 rdfs:label "Amination of 3-Haloisoxazolines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.24"^^xsd:string .
+
+rxc:C_1_3_25 rdfs:label "Amination of Halothiadiazoles"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.25"^^xsd:string .
+
+rxc:C_1_3_26 rdfs:label "Direct Amination of Quinones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.26"^^xsd:string .
+
+rxc:C_1_3_27 rdfs:label "Amination of Halogenated Pyrazolo[1,5-a]quinazolines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.27"^^xsd:string .
+
+rxc:C_1_3_28 rdfs:label "N-arylation of Cyclic Hydrazides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.28"^^xsd:string .
+
+rxc:C_1_3_29 rdfs:label "N-arylation with Diaryliodonium Salts"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.29"^^xsd:string .
+
+rxc:C_1_3_3 rdfs:label "Chan-Lam Coupling"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.3"^^xsd:string ;
+    rxc:hasMechanism "Chan-Lam Coupling"^^xsd:string .
+
+rxc:C_1_3_30 rdfs:label "Direct C-H Amination of Heteroarenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.30"^^xsd:string .
+
+rxc:C_1_3_31 rdfs:label "Amination of Heteroaryl Thiones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.31"^^xsd:string .
+
+rxc:C_1_3_32 rdfs:label "Amination of Halogenated Thienopyridines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.32"^^xsd:string .
+
+rxc:C_1_3_33 rdfs:label "Aminomethylation of Aryl Halides with N-Methylamines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.33"^^xsd:string .
+
+rxc:C_1_3_34 rdfs:label "Transarylation of Secondary Amines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.34"^^xsd:string .
+
+rxc:C_1_3_35 rdfs:label "Amination of Heteroaryl Triflates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.35"^^xsd:string .
+
+rxc:C_1_3_36 rdfs:label "Amination of Halooxazoles"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.36"^^xsd:string .
+
+rxc:C_1_3_37 rdfs:label "Amination of Halogenated Pyrrolo[2,3-d]pyrimidines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.37"^^xsd:string .
+
+rxc:C_1_3_38 rdfs:label "Amination of Hydroxy-heteroarenes"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.38"^^xsd:string .
+
+rxc:C_1_3_39 rdfs:label "Amination of o-Silyl Aryl Triflates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.39"^^xsd:string .
+
+rxc:C_1_3_4 rdfs:label "Goldberg Reaction"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.4"^^xsd:string ;
+    rxc:hasMechanism "Goldberg Reaction"^^xsd:string .
+
+rxc:C_1_3_40 rdfs:label "Amination of 2-Halo-1,3-diazines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.40"^^xsd:string .
+
+rxc:C_1_3_41 rdfs:label "Amination of Halogenated Pyrazolo[3,4-d]pyrimidines"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.41"^^xsd:string .
+
+rxc:C_1_3_42 rdfs:label "Amination of Aryl Triflates"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.42"^^xsd:string .
+
+rxc:C_1_3_43 rdfs:label "Amination of 2-Haloimidazoles"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.43"^^xsd:string .
+
+rxc:C_1_3_5_1 rdfs:label "Electron-Deficient Aryl Halide + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[F;H0;D1;+0]>>[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]"^^xsd:string .
+
+rxc:C_1_3_5_10 rdfs:label "Electron-Deficient Heteroaryl Halide + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.10"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Heteroaryl Halide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_11 rdfs:label "Electron-Deficient Heteroaryl Halide + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.11"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_12 rdfs:label "Electron-Deficient Heteroaryl Sulfoxide + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.12"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfoxide"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_13 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.13"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_14 rdfs:label "Electron-Deficient Heteroaryl Sulfoxide + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.14"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfoxide"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_15 rdfs:label "Electron-Deficient Heteroaryl Thioether + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.15"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Thioether"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_16 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.16"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_17 rdfs:label "Electron-Deficient Aryl Halide + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.17"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Aryl Halide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_18 rdfs:label "Electron-Deficient Heteroaryl Thioether + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.18"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Thioether"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_19 rdfs:label "Electron-Deficient Aryl Halide + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.19"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_2 rdfs:label "Electron-Deficient Aryl Halide + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.2"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[C;H0;D4;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H0;D3;+0:6])-[F;H0;D1;+0]>>[C;H0;D4;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H0;D3;+0:6]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H0;D3;+0:6])-[F;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H1;D3;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H0;D3;+0:6]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H1;D2;+0:6])-[F;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H1;D3;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H1;D2;+0:6]"^^xsd:string .
+
+rxc:C_1_3_5_20 rdfs:label "Electron-Deficient Aryl Halide + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.20"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_21 rdfs:label "Electron-Deficient Aryl Halide + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.21"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_22 rdfs:label "Electron-Deficient Aryl Halide + 2-Hydroxypyridine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.22"^^xsd:string ;
+    rxc:hasFunctionalGroup "2-Hydroxypyridine"^^xsd:string,
+        "Electron-Deficient Aryl Halide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_23 rdfs:label "Electron-Deficient Heteroaryl Thioether + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.23"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Thioether"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_24 rdfs:label "Electron-Deficient Heteroaryl Triflate + Primary Benzylic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.24"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Triflate"^^xsd:string,
+        "Primary Benzylic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_25 rdfs:label "Electron-Deficient Heteroaryl Amine + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.25"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Amine"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_26 rdfs:label "Electron-Deficient Heteroaryl Secondary Amine + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.26"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Secondary Amine"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_27 rdfs:label "Electron-Deficient Aryl Halide + Azide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.27"^^xsd:string ;
+    rxc:hasFunctionalGroup "Azide"^^xsd:string,
+        "Electron-Deficient Aryl Halide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_28 rdfs:label "Nitro-Heteroaryl Halide + Primary Aliphatic Amine to Diamino-Heteroarene"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.28"^^xsd:string ;
+    rxc:hasFunctionalGroup "Nitro-Heteroaryl Halide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_29 rdfs:label "Electron-Deficient Heteroaryl Thioether + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.29"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Thioether"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_3 rdfs:label "Electron-Deficient Aryl Halide + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.3"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "N-Heterocycle"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[c;H0;D3;+0:1]:[n;H1;D2;+0:2]:[c;H0;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H0;D3;+0:6])-[F;H0;D1;+0]>>[c;H0;D3;+0:1]:[n;H0;D3;+0:2](-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H0;D3;+0:6]):[c;H0;D3;+0:3]"^^xsd:string,
+        "[c;H0;D3;+0:1]:[n;H1;D2;+0:2]:[c;H0;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H0;D3;+0:6])-[F;H0;D1;+0]>>[c;H0;D3;+0:1]:[n;H0;D3;+0:2](:[c;H0;D3;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H0;D3;+0:6]"^^xsd:string,
+        "[c;H0;D3;+0:1]:[n;H1;D2;+0:2]:[c;H0;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H1;D2;+0:6])-[F;H0;D1;+0]>>[c;H0;D3;+0:1]:[n;H0;D3;+0:2](-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H1;D2;+0:6]):[c;H0;D3;+0:3]"^^xsd:string .
+
+rxc:C_1_3_5_30 rdfs:label "Electron-Deficient Heteroaryl Triflate + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.30"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Triflate"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_31 rdfs:label "Fluorobenzoic Acid + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.31"^^xsd:string ;
+    rxc:hasFunctionalGroup "Fluorobenzoic Acid"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_32 rdfs:label "Electron-Deficient Heteroaryl Sulfone + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.32"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "N-Heterocycle"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_33 rdfs:label "Electron-Deficient Heteroaryl Secondary Amine + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.33"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Secondary Amine"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_34 rdfs:label "Electron-Deficient Heteroaryl Thioether + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.34"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Heteroaryl Thioether"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_35 rdfs:label "Electron-Deficient Heteroaryl Halide + Azide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.35"^^xsd:string ;
+    rxc:hasFunctionalGroup "Azide"^^xsd:string,
+        "Electron-Deficient Heteroaryl Halide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_36 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.36"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Heteroaryl Sulfone"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_37 rdfs:label "Electron-Deficient Heteroaryl Thioether + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.37"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Thioether"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_38 rdfs:label "Electron-Deficient Aryl Halide + Sulfonamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.38"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Sulfonamide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_39 rdfs:label "Electron-Deficient Heteroaryl Triflate + Secondary Mixed Alkyl/Aryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.39"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Triflate"^^xsd:string,
+        "Secondary Mixed Alkyl/Aryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_4 rdfs:label "Electron-Deficient Heteroaryl Halide + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.4"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[#6;+0:1]-[N;H2;D1;+0:2].[a;+0:3]:[c;H0;D3;+0:4](:[a;+0:5])-[F,Cl,Br,I;H0;+0]>>[#6;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:4](:[a;+0:3]):[a;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]):[n;H0;D2;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[n;H0;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[F;H0;D1;+0]>>[n;H0;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]"^^xsd:string .
+
+rxc:C_1_3_5_40 rdfs:label "Electron-Deficient Heteroaryl Primary Amine + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.40"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Primary Amine"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_41 rdfs:label "Electron-Deficient Aryl Fluoride + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.41"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Fluoride"^^xsd:string,
+        "N-Heterocycle"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_42 rdfs:label "Electron-Deficient Heteroaryl Triazole + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.42"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Triazole"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_43 rdfs:label "Electron-Deficient Aryl Halide + Lactam (Cyclic Amide)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.43"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Lactam (Cyclic Amide)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_44 rdfs:label "Fluoroquinolone + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.44"^^xsd:string ;
+    rxc:hasFunctionalGroup "Fluoroquinolone"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_45 rdfs:label "Electron-Deficient Heteroaryl Triflate + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.45"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Triflate"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_46 rdfs:label "Electron-Deficient Heteroaryl Nitro compound + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.46"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Nitro compound"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_47 rdfs:label "Electron-Deficient Heteroaryl O-Benzotriazole + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.47"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl O-Benzotriazole"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_48 rdfs:label "Electron-Deficient Aryl Nitro compound + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.48"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Nitro compound"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_49 rdfs:label "Electron-Deficient Aryl Fluoride + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.49"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Fluoride"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_5 rdfs:label "Electron-Deficient Heteroaryl Halide + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.5"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[C;H0;D4;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[n;H0;D2;+0:6])-[F;H0;D1;+0]>>[C;H0;D4;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3].[c;H0;D3;+0:4](:[c;H0;D3;+0:5])(:[c;H0;D3;+0:6])-[F;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H1;D3;+0:3])-[c;H0;D3;+0:4](:[c;H0;D3;+0:5]):[c;H0;D3;+0:6]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[n;H0;D2;+0:6])-[F;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H1;D3;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string .
+
+rxc:C_1_3_5_50 rdfs:label "Electron-Deficient Heteroaryl Tosylate + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.50"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Tosylate"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_51 rdfs:label "Electron-Deficient Heteroaryl Tosylate + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.51"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Tosylate"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_52 rdfs:label "Electron-Deficient Heteroaryl Tertiary Amine + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.52"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Tertiary Amine"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_53 rdfs:label "Electron-Deficient Aryl Halide + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.53"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_54 rdfs:label "Electron-Deficient Heteroaryl Halide + Hydroxylamine or Alkoxyamine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.54"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "Hydroxylamine or Alkoxyamine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_55 rdfs:label "Electron-Deficient Heteroaryl Halide + N,N-Dimethylformamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.55"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "N,N-Dimethylformamide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_56 rdfs:label "Electron-Deficient Heteroaryl Ether + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.56"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Ether"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_57 rdfs:label "Electron-Deficient Heteroaryl Alkoxyamine + Hydroxylamine or Alkoxyamine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.57"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Alkoxyamine"^^xsd:string,
+        "Hydroxylamine or Alkoxyamine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_58 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.58"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_59 rdfs:label "Electron-Deficient Aryl Halide + 4-Hydroxypyridine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.59"^^xsd:string ;
+    rxc:hasFunctionalGroup "4-Hydroxypyridine"^^xsd:string,
+        "Electron-Deficient Aryl Halide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_6 rdfs:label "Electron-Deficient Heteroaryl Halide + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.6"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "N-Heterocycle"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[c;H0;D3;+0:1]:[n;H1;D2;+0:2]:[c;H0;D3;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[n;H0;D2;+0:6])-[F;H0;D1;+0]>>[c;H0;D3;+0:1]:[n;H0;D3;+0:2](:[c;H0;D3;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string,
+        "[c;H0;D3;+0:1]:[n;H1;D2;+0:2]:[c;H1;D2;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[c;H0;D3;+0:6])-[F;H0;D1;+0]>>[c;H0;D3;+0:1]:[n;H0;D3;+0:2](:[c;H1;D2;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[c;H0;D3;+0:6]"^^xsd:string,
+        "[c;H0;D3;+0:1]:[n;H1;D2;+0:2]:[c;H1;D2;+0:3].[c;H0;D3;+0:4](:[c;H1;D2;+0:5])(:[n;H0;D2;+0:6])-[F;H0;D1;+0]>>[c;H0;D3;+0:1]:[n;H0;D3;+0:2](:[c;H1;D2;+0:3])-[c;H0;D3;+0:4](:[c;H1;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string .
+
+rxc:C_1_3_5_60 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Sulfonamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.60"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "Sulfonamide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_61 rdfs:label "Electron-Deficient Heteroaryl Thiocyanate + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.61"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Thiocyanate"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_62 rdfs:label "Electron-Deficient Aryl Nitro compound + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.62"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Nitro compound"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_63 rdfs:label "Electron-Deficient Heteroaryl Primary Amine + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.63"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Primary Amine"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_64 rdfs:label "Electron-Deficient Aryl Tosylate + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.64"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Tosylate"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_65 rdfs:label "Electron-Deficient Aryl Nitro compound + Azide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.65"^^xsd:string ;
+    rxc:hasFunctionalGroup "Azide"^^xsd:string,
+        "Electron-Deficient Aryl Nitro compound"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_66 rdfs:label "Electron-Deficient Heteroaryl Sulfoxide + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.66"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfoxide"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_67 rdfs:label "Electron-Deficient Aryl Ether + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.67"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Ether"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_68 rdfs:label "Electron-Deficient Aryl Ether + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.68"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Ether"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_69 rdfs:label "Fluoroquinolone + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.69"^^xsd:string ;
+    rxc:hasFunctionalGroup "Fluoroquinolone"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_7 rdfs:label "Electron-Deficient Heteroaryl Halide + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.7"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Halide"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[F;H0;D1;+0]>>[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[c;+0:1]-[N;H2;D1;+0:2].[a;+0:3]:[c;H0;D3;+0:4](:[a;+0:5])-[F,Cl,Br,I;H0;+0]>>[c;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:4](:[a;+0:3]):[a;+0:5]"^^xsd:string .
+
+rxc:C_1_3_5_70 rdfs:label "Electron-Deficient Heteroaryl Sulfonate + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.70"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfonate"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_71 rdfs:label "Electron-Deficient Heteroaryl Triflate + Secondary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.71"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Triflate"^^xsd:string,
+        "Secondary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_72 rdfs:label "Nitro-Aryl Fluoride + Primary Aliphatic Amine to Diamino-Arene"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.72"^^xsd:string ;
+    rxc:hasFunctionalGroup "Nitro-Aryl Fluoride"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_73 rdfs:label "Electron-Deficient Heteroaryl Fluoride + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.73"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Fluoride"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_74 rdfs:label "Electron-Deficient Aryl Ether + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.74"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Aryl Ether"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_75 rdfs:label "Electron-Deficient Aryl Halide + Methylamine to Benzylamine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.75"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Halide"^^xsd:string,
+        "Methylamine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_76 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.76"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_77 rdfs:label "Electron-Deficient Heteroaryl Sulfoxide + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.77"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfoxide"^^xsd:string,
+        "Hydrazine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_78 rdfs:label "Electron-Deficient Aryl Fluoride + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.78"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Fluoride"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_79 rdfs:label "Trichloromethyl-1,2,4-oxadiazole + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.79"^^xsd:string ;
+    rxc:hasFunctionalGroup "Primary Aliphatic Amine"^^xsd:string,
+        "Trichloromethyl-1,2,4-oxadiazole"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_8 rdfs:label "Electron-Deficient Heteroaryl Nitramine + Primary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.8"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Nitramine"^^xsd:string,
+        "Primary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[C;H2;D2;+0:2].[n;H0;D2;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0]-[N;H0;D3;+1](=[O;H0;D1;+0])-[O;H0;D1;-1]):[n;H1;D2;+0:5]>>[n;H0;D2;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[C;H2;D2;+0:2]):[n;H1;D2;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H2;D2;+0:2].[n;H0;D3;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0]-[N;H0;D3;+1](=[O;H0;D1;+0])-[O;H0;D1;-1]):[n;H0;D2;+0:5]>>[n;H0;D3;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[C;H2;D2;+0:2]):[n;H0;D2;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H2;D2;+0:2].[n;H1;D2;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0]-[N;H0;D3;+1](=[O;H0;D1;+0])-[O;H0;D1;-1]):[n;H0;D2;+0:5]>>[n;H1;D2;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[C;H2;D2;+0:2]):[n;H0;D2;+0:5]"^^xsd:string .
+
+rxc:C_1_3_5_80 rdfs:label "Electron-Deficient Heteroaryl Sulfoxide + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.80"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfoxide"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_81 rdfs:label "Electron-Deficient Heteroaryl Ether + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.81"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Heteroaryl Ether"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_82 rdfs:label "Electron-Deficient Aryl Nitro compound + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.82"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Nitro compound"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_83 rdfs:label "Electron-Deficient Heteroaryl Tertiary Amine + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.83"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Tertiary Amine"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_84 rdfs:label "Electron-Deficient Heteroaryl Sulfone + N-Aryl Formamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.84"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "N-Aryl Formamide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_85 rdfs:label "Electron-Deficient Heteroaryl Sulfate + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.85"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfate"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_86 rdfs:label "Trichloromethyl-1,2,4-oxadiazole + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.86"^^xsd:string ;
+    rxc:hasFunctionalGroup "Secondary Amine"^^xsd:string,
+        "Trichloromethyl-1,2,4-oxadiazole"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_87 rdfs:label "Electron-Deficient Heteroaryl O-Benzotriazole + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.87"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl O-Benzotriazole"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_88 rdfs:label "Electron-Deficient Aryl Secondary Amine + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.88"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Aryl Secondary Amine"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_89 rdfs:label "Electron-Deficient Heteroaryl Sulfoxide + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.89"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Electron-Deficient Heteroaryl Sulfoxide"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_9 rdfs:label "Electron-Deficient Heteroaryl Sulfone + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.9"^^xsd:string ;
+    rxc:hasFunctionalGroup "Electron-Deficient Heteroaryl Sulfone"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rxc:smirks "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3].[c;H0;D3;+0:4](:[n;H0;D2;+0:5])(:[n;H0;D2;+0:6])-[S;H0;D4;+0](-[C;H3;D1;+0])(=[O;H0;D1;+0])=[O;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H1;D3;+0:3])-[c;H0;D3;+0:4](:[n;H0;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H1;D3;+0:3].[c;H0;D3;+0:4](:[n;H0;D2;+0:5])(:[n;H0;D2;+0:6])-[S;H0;D4;+0](-[C;H3;D1;+0])(=[O;H0;D1;+0])=[O;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[c;H0;D3;+0:4](:[n;H0;D2;+0:5]):[n;H0;D2;+0:6])-[C;H1;D3;+0:3]"^^xsd:string,
+        "[C;H1;D3;+0:1]-[N;H1;D2;+0:2]-[C;H2;D2;+0:3].[c;H0;D3;+0:4](:[n;H0;D2;+0:5])(:[n;H0;D2;+0:6])-[S;H0;D4;+0](-[C;H3;D1;+0])(=[O;H0;D1;+0])=[O;H0;D1;+0]>>[C;H1;D3;+0:1]-[N;H0;D3;+0:2](-[C;H2;D2;+0:3])-[c;H0;D3;+0:4](:[n;H0;D2;+0:5]):[n;H0;D2;+0:6]"^^xsd:string .
+
+rxc:C_1_3_5_90 rdfs:label "Chlorobenzoic Acid + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.90"^^xsd:string ;
+    rxc:hasFunctionalGroup "Chlorobenzoic Acid"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_5_91 rdfs:label "Halogenated Heteroaryl Carboxylic Acid + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_5 ;
+    rxc:code "1.3.5.91"^^xsd:string ;
+    rxc:hasFunctionalGroup "Halogenated Heteroaryl Carboxylic Acid"^^xsd:string,
+        "Secondary Amine"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
+rxc:C_1_3_6_1 rdfs:label "Heteroaryl Halide + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string ;
+    rxc:smirks "[C;+0:1]-[N;H2;D1;+0:2].[c,n;+0:4]:[c;H0;D3;+0:3](:[c,n;+0:5])-[F,Cl,Br,I;H0;+0]>>[C;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3](:[c,n;+0:4]):[c,n;+0:5]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H0;D4;+0:2].[n;H0;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[I;H0;D1;+0]>>[n;H0;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[C;H0;D4;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H1;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[F;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[C;H1;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[C;H1;D3;+0:2].[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[I;H0;D1;+0]>>[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[C;H1;D3;+0:2]"^^xsd:string .
+
+rxc:C_1_3_6_10 rdfs:label "2,4-Dichloroquinazoline + Primary Amine + Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.10"^^xsd:string ;
+    rxc:hasFunctionalGroup "2,4-Dichloroquinazoline"^^xsd:string,
+        "Primary Amine"^^xsd:string,
+        "Secondary Amine"^^xsd:string .
+
+rxc:C_1_3_6_11 rdfs:label "Heteroaryl Halide + Imine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.11"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Imine"^^xsd:string .
+
+rxc:C_1_3_6_12 rdfs:label "Heteroaryl Halide + Hydrazide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.12"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Hydrazide"^^xsd:string .
+
+rxc:C_1_3_6_13 rdfs:label "Heteroaryl Dihalide + Primary Aromatic Amine + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.13"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "N-Heterocycle"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string .
+
+rxc:C_1_3_6_14 rdfs:label "Heteroaryl Halide + Carbamate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.14"^^xsd:string ;
+    rxc:hasFunctionalGroup "Carbamate"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_15 rdfs:label "Heteroaryl Halide + Guanidine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.15"^^xsd:string ;
+    rxc:hasFunctionalGroup "Guanidine"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_16 rdfs:label "Heteroaryl Halide + Primary Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.16"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Primary Amide"^^xsd:string .
+
+rxc:C_1_3_6_17 rdfs:label "Heteroaryl Halide + N-Boc Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.17"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "N-Boc Secondary Amine"^^xsd:string .
+
+rxc:C_1_3_6_18 rdfs:label "Heteroaryl Dihalide + Arylboronic Acid + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.18"^^xsd:string ;
+    rxc:hasFunctionalGroup "Arylboronic Acid"^^xsd:string,
+        "Heteroaryl Dihalide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string .
+
+rxc:C_1_3_6_19 rdfs:label "Heteroaryl Halide + Sulfonamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.19"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Sulfonamide"^^xsd:string .
+
+rxc:C_1_3_6_2 rdfs:label "Heteroaryl Halide + Secondary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.2"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Aliphatic Amine"^^xsd:string .
+
+rxc:C_1_3_6_20 rdfs:label "Intramolecular N-arylation to Fused Diazepinones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.20"^^xsd:string ;
+    rxc:hasFunctionalGroup "Fused Diazepinones"^^xsd:string,
+        "Intramolecular N-arylation"^^xsd:string .
+
+rxc:C_1_3_6_21 rdfs:label "Heteroaryl Halide + Secondary Mixed Alkyl/Heteroaryl Amine to Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.21"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Mixed Alkyl/Heteroaryl Amine"^^xsd:string .
+
+rxc:C_1_3_6_22 rdfs:label "Heteroaryl Dihalide + Primary Aliphatic Amine + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.22"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string .
+
+rxc:C_1_3_6_23 rdfs:label "Heteroaryl Halide + Alkoxyamine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.23"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alkoxyamine"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_24 rdfs:label "Intramolecular N-arylation to Fused Pyrazinones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.24"^^xsd:string ;
+    rxc:hasFunctionalGroup "Fused Pyrazinones"^^xsd:string,
+        "Intramolecular N-arylation"^^xsd:string .
+
+rxc:C_1_3_6_25 rdfs:label "Heteroaryl Halide + Lactam (Cyclic Amide)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.25"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Lactam (Cyclic Amide)"^^xsd:string .
+
+rxc:C_1_3_6_26 rdfs:label "Heteroaryl Halide + Secondary Allylic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.26"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Allylic Amine"^^xsd:string .
+
+rxc:C_1_3_6_27 rdfs:label "Heteroaryl Halide + Secondary Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.27"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Amide"^^xsd:string .
+
+rxc:C_1_3_6_28 rdfs:label "Heteroaryl Halide + Urea"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.28"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Urea"^^xsd:string .
+
+rxc:C_1_3_6_29 rdfs:label "Heteroaryl Halide + Cyclic Carbamate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.29"^^xsd:string ;
+    rxc:hasFunctionalGroup "Cyclic Carbamate"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_3 rdfs:label "Heteroaryl Halide + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.3"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "N-Heterocycle"^^xsd:string .
+
+rxc:C_1_3_6_30 rdfs:label "Heteroaryl Dihalide + Primary Heteroaryl Amine + Secondary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.30"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string,
+        "Secondary Aliphatic Amine"^^xsd:string .
+
+rxc:C_1_3_6_31 rdfs:label "Heteroaryl Halide + Cyclic Urea"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.31"^^xsd:string ;
+    rxc:hasFunctionalGroup "Cyclic Urea"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_32 rdfs:label "Heteroaryl Halide + Nitroarene"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.32"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Nitroarene"^^xsd:string .
+
+rxc:C_1_3_6_33 rdfs:label "Heteroaryl Halide + Hydrazone"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.33"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Hydrazone"^^xsd:string .
+
+rxc:C_1_3_6_34 rdfs:label "Heteroaryl Halide + N-Aryl Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.34"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "N-Aryl Amide"^^xsd:string .
+
+rxc:C_1_3_6_35 rdfs:label "Heteroaryl Halide + 2-Hydroxypyridine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.35"^^xsd:string ;
+    rxc:hasFunctionalGroup "2-Hydroxypyridine"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_36 rdfs:label "Heteroaryl Halide + Secondary Benzylic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.36"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Benzylic Amine"^^xsd:string .
+
+rxc:C_1_3_6_37 rdfs:label "Heteroaryl Halide + Secondary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.37"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Heteroaryl Amine"^^xsd:string .
+
+rxc:C_1_3_6_38 rdfs:label "Heteroaryl Halide + Carbazate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.38"^^xsd:string ;
+    rxc:hasFunctionalGroup "Carbazate"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_39 rdfs:label "Heteroaryl Halide + Piperazin-2-one"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.39"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Piperazin-2-one"^^xsd:string .
+
+rxc:C_1_3_6_4 rdfs:label "Heteroaryl Halide + Primary Aromatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.4"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Primary Aromatic Amine"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[Br;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[Cl;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[n;H0;D2;+0:3]:[c;H0;D3;+0:4](:[n;H0;D2;+0:5])-[I;H0;D1;+0]>>[n;H0;D2;+0:3]:[c;H0;D3;+0:4](-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]):[n;H0;D2;+0:5]"^^xsd:string,
+        "[c;H0;+0:1]-[N;H2;D1;+0:2].[a;+0:3]:[c;H0;D3;+0:4](:[a;+0:5])-[F,Cl,Br,I;H0;+0]>>[c;H0;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:4](:[a;+0:3]):[a;+0:5]"^^xsd:string .
+
+rxc:C_1_3_6_40 rdfs:label "Heteroaryl Dihalide + Secondary Amine + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.40"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "Hydrazine"^^xsd:string,
+        "Secondary Amine"^^xsd:string .
+
+rxc:C_1_3_6_41 rdfs:label "Heteroaryl Dihalide + Primary Aliphatic Amine + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.41"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "N-Heterocycle"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string .
+
+rxc:C_1_3_6_42 rdfs:label "Heteroaryl Halide + N-Aryl Formamide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.42"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "N-Aryl Formamide"^^xsd:string .
+
+rxc:C_1_3_6_43 rdfs:label "Heteroaryl Dihalide + Primary Aliphatic Amine + Primary Benzylic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.43"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Dihalide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string,
+        "Primary Benzylic Amine"^^xsd:string .
+
+rxc:C_1_3_6_44 rdfs:label "Heteroaryl Halide + Alpha-Amino Acid"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.44"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Amino Acid"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_6_45 rdfs:label "Heteroaryl Halide + Pyridinone"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.45"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Pyridinone"^^xsd:string .
+
+rxc:C_1_3_6_5 rdfs:label "Heteroaryl Halide + Secondary Aryl or Mixed Alkyl/Aryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.5"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Secondary Aryl or Mixed Alkyl/Aryl Amine"^^xsd:string .
+
+rxc:C_1_3_6_6 rdfs:label "Heteroaryl Halide + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.6"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string .
+
+rxc:C_1_3_6_7 rdfs:label "Heteroaryl Halide + Hydrazine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.7"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Hydrazine"^^xsd:string .
+
+rxc:C_1_3_6_8 rdfs:label "Heteroaryl Halide + Primary Benzylic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.8"^^xsd:string ;
+    rxc:hasFunctionalGroup "Heteroaryl Halide"^^xsd:string,
+        "Primary Benzylic Amine"^^xsd:string .
+
+rxc:C_1_3_6_9 rdfs:label "Heteroaryl Halide + Ammonia"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_6 ;
+    rxc:code "1.3.6.9"^^xsd:string ;
+    rxc:hasFunctionalGroup "Ammonia"^^xsd:string,
+        "Heteroaryl Halide"^^xsd:string .
+
+rxc:C_1_3_7 rdfs:label "N-vinylation with Vinyl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.7"^^xsd:string .
+
+rxc:C_1_3_8_1 rdfs:label "Aryl Halide + Primary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.1"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Primary Aliphatic Amine"^^xsd:string .
+
+rxc:C_1_3_8_10 rdfs:label "Aryl Halide + Azide to Primary Aniline"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.10"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Azide"^^xsd:string .
+
+rxc:C_1_3_8_11 rdfs:label "Aryl Halide + Hydrazone"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.11"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Hydrazone"^^xsd:string .
+
+rxc:C_1_3_8_12 rdfs:label "Aryl Halide + Alpha-Amino Acid"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.12"^^xsd:string ;
+    rxc:hasFunctionalGroup "Alpha-Amino Acid"^^xsd:string,
+        "Aryl Halide"^^xsd:string .
+
+rxc:C_1_3_8_13 rdfs:label "Aryl Halide + Secondary Aryl or Mixed Alkyl/Aryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.13"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Secondary Aryl or Mixed Alkyl/Aryl Amine"^^xsd:string .
+
+rxc:C_1_3_8_14 rdfs:label "Aryl Halide + Carbazate"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.14"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Carbazate"^^xsd:string .
+
+rxc:C_1_3_8_15 rdfs:label "Aryl Halide + Secondary Aliphatic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.15"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Secondary Aliphatic Amine"^^xsd:string .
+
+rxc:C_1_3_8_16 rdfs:label "Aryl Halide + Secondary Cyclic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.16"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Secondary Cyclic Amine"^^xsd:string .
+
+rxc:C_1_3_8_2 rdfs:label "Aryl Halide + Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.2"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Primary Aromatic Amine (Aniline)"^^xsd:string ;
+    rxc:smirks "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[I;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[I;H0;D1;+0]>>[c;H0;D3;+0:3]:[c;H0;D3;+0:4](:[c;H1;D2;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[N;H2;D1;+0:1]-[c;H0;D3;+0:2].[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[I;H0;D1;+0]>>[c;H1;D2;+0:3]:[c;H0;D3;+0:4](:[c;H0;D3;+0:5])-[N;H1;D2;+0:1]-[c;H0;D3;+0:2]"^^xsd:string,
+        "[c;H0;+0:1]-[N;H2;D1;+0:2].[c;H0;D3;+0:3]-[Br,I;H0;+0].[N;H0;+0:4]=[C;H0;+0:5]-[N;H1;D2;+0:6]>>[c;H0;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3].[N;H0;+0:4]=[C;H0;+0:5]-[N;H2;D1;+0:6]"^^xsd:string,
+        "[c;H0;+0:1]-[N;H2;D1;+0:2].[c;H0;D3;+0:3]-[Br;H0;+0]>>[c;H0;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3]"^^xsd:string,
+        "[c;H0;+0:1]-[N;H2;D1;+0:2].[c;H0;D3;+0:3]-[I;H0;+0]>>[c;H0;+0:1]-[N;H1;D2;+0:2]-[c;H0;D3;+0:3]"^^xsd:string .
+
+rxc:C_1_3_8_3 rdfs:label "Aryl Halide + Primary Heteroaryl Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.3"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Primary Heteroaryl Amine"^^xsd:string .
+
+rxc:C_1_3_8_4 rdfs:label "Aryl Halide + N-Heterocycle"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.4"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "N-Heterocycle"^^xsd:string .
+
+rxc:C_1_3_8_5 rdfs:label "Aryl Halide + Primary Amide"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.5"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Primary Amide"^^xsd:string .
+
+rxc:C_1_3_8_6 rdfs:label "Aryl Halide + Imine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.6"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Imine"^^xsd:string .
+
+rxc:C_1_3_8_7 rdfs:label "Aryl Halide + N-Boc Secondary Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.7"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "N-Boc Secondary Amine"^^xsd:string .
+
+rxc:C_1_3_8_8 rdfs:label "Aryl Halide + Pyridin-2-one"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.8"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Pyridin-2-one"^^xsd:string .
+
+rxc:C_1_3_8_9 rdfs:label "Aryl Halide + Primary Benzylic Amine"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3_8 ;
+    rxc:code "1.3.8.9"^^xsd:string ;
+    rxc:hasFunctionalGroup "Aryl Halide"^^xsd:string,
+        "Primary Benzylic Amine"^^xsd:string .
+
+rxc:C_1_3_9 rdfs:label "Amination of Heteroaryl-ones"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.9"^^xsd:string .
+
+rxc:C_1_1_10 rdfs:label "N-substitution with Heteroaryl Thioethers (SNAr)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.10"^^xsd:string ;
+    rxc:hasMechanism "N-substitution with Heteroaryl Thioethers (SNAr)"^^xsd:string .
+
+rxc:C_1_1_7 rdfs:label "N-substitution with Heteroaryl Halides (SNAr)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.7"^^xsd:string ;
+    rxc:hasMechanism "N-substitution with Heteroaryl Halides (SNAr)"^^xsd:string .
+
+rxc:C_1_3_1 rdfs:label "Buchwald-Hartwig Amination"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.1"^^xsd:string ;
+    rxc:hasMechanism "Buchwald-Hartwig Amination"^^xsd:string .
+
+rxc:C_1_3_8 rdfs:label "Amination of Aryl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.8"^^xsd:string .
+
+rxc:C_1_1_1 rdfs:label "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_1 ;
+    rxc:code "1.1.1"^^xsd:string ;
+    rxc:hasMechanism "Alkylation with Alkyl Halides or Sulfonates (SN2 type)"^^xsd:string .
+
+rxc:C_1_3 rdfs:label "N-arylation with Ar-X"^^xsd:string ;
+    rxc:code "1.3"^^xsd:string .
+
+rxc:C_1_1 rdfs:label "N-substitution with alkyl-X"^^xsd:string ;
+    rxc:code "1.1"^^xsd:string .
+
+rxc:C_1_3_6 rdfs:label "Amination of Heteroaryl Halides"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.6"^^xsd:string .
+
+rxc:C_1_3_5 rdfs:label "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string ;
+    rdfs:subClassOf rxc:C_1_3 ;
+    rxc:code "1.3.5"^^xsd:string ;
+    rxc:hasMechanism "Nucleophilic Aromatic Substitution (SNAr)"^^xsd:string .
+
