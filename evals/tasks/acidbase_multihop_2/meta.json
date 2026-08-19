@@ -1,0 +1,17 @@
+{
+  "domain": "acidbase_multihop_2",
+  "cartridge": "chebi-acidbase",
+  "hop_count": 2,
+  "n_tasks": 78,
+  "n_paths": 20,
+  "modalities": [
+    "ii",
+    "is",
+    "si",
+    "ss"
+  ],
+  "families": [
+    "mh-ab"
+  ],
+  "generator": "scripts/build_acidbase_multihop_tasks.py"
+}

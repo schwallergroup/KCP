@@ -554,4 +554,10 @@ class RxClassGrader:
             return self._boolean.grade(response, task)
         if base == "f4":
             return grade_choice_row(response, task)
+        # Multi-hop rxclass hierarchy tasks: forced-choice of an ancestor family,
+        # or a yes/no "is X a kind of Y" proposition N tiers up.
+        if family.startswith("mh-rx"):
+            if "choice" in family:
+                return grade_choice_row(response, task)
+            return self._boolean.grade(response, task)
         raise ValueError(f"unknown rxclass family: {family!r}")

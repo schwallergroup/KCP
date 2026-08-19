@@ -8,7 +8,9 @@ consistency / subsumption / inferred subclass materialization.
 from __future__ import annotations
 
 import tempfile
+from collections import deque
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -68,6 +70,71 @@ def _asserted_subclass_pairs(tbox_path: Path, abox_path: Path) -> set[tuple[str,
         if isinstance(s, rdflib.URIRef) and isinstance(o, rdflib.URIRef):
             pairs.add((str(s), str(o)))
     return pairs
+
+
+@lru_cache(maxsize=16)
+def _cached_asserted_subclass_adjacency(
+    tbox_path: str,
+    abox_path: str,
+    tbox_mtime_ns: int,
+    abox_mtime_ns: int,
+) -> dict[str, tuple[str, ...]]:
+    """Load deterministic named-class adjacency from asserted source graphs."""
+    del tbox_mtime_ns, abox_mtime_ns  # Values are cache-key invalidators.
+    pairs = _asserted_subclass_pairs(Path(tbox_path), Path(abox_path))
+    mutable: dict[str, set[str]] = {}
+    for sub, sup in pairs:
+        mutable.setdefault(sub, set()).add(sup)
+    return {sub: tuple(sorted(supers)) for sub, supers in mutable.items()}
+
+
+def named_class_hierarchy_path(
+    cartridge: Cartridge,
+    sub: str,
+    sup: str,
+) -> dict[str, Any]:
+    """Return the shortest asserted ``rdfs:subClassOf`` witness, if one exists.
+
+    This is deliberately a graph operation over named classes, not an OWL-DL
+    classification. It makes large taxonomies such as rxclass practical while
+    leaving the existing HermiT-backed operations unchanged.
+    """
+    namespaces = cartridge.manifest.namespaces
+    sub_iri = resolve_iri(sub, namespaces)
+    sup_iri = resolve_iri(sup, namespaces)
+    if sub_iri == sup_iri:
+        return {"entailed": True, "path": [sub_iri], "hop_count": 0}
+
+    tbox = cartridge.tbox_path
+    abox = cartridge.abox_path
+    adjacency = _cached_asserted_subclass_adjacency(
+        str(tbox.resolve()),
+        str(abox.resolve()),
+        tbox.stat().st_mtime_ns,
+        abox.stat().st_mtime_ns,
+    )
+
+    queue: deque[str] = deque([sub_iri])
+    predecessor: dict[str, str | None] = {sub_iri: None}
+    while queue:
+        current = queue.popleft()
+        for parent in adjacency.get(current, ()):
+            if parent in predecessor:
+                continue
+            predecessor[parent] = current
+            if parent == sup_iri:
+                path = [sup_iri]
+                while predecessor[path[-1]] is not None:
+                    path.append(predecessor[path[-1]])  # type: ignore[arg-type]
+                path.reverse()
+                return {
+                    "entailed": True,
+                    "path": path,
+                    "hop_count": len(path) - 1,
+                }
+            queue.append(parent)
+
+    return {"entailed": False, "path": [], "hop_count": None}
 
 
 def classify_cartridge(

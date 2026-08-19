@@ -38,10 +38,17 @@ TOOL_DESCRIPTIONS: dict[str, str] = {
         "to follow relations semantic_search cannot, such as from an entity to "
         "its conjugate partner or parent class. Take entity IRIs from "
         "semantic_search and property IRIs from get_manifest. Patterns match "
-        "across all cartridge graphs, so no GRAPH clause is needed. Example: "
+        "across all cartridge graphs, so no GRAPH clause is needed. One hop: "
         "SELECT ?partner ?label WHERE { <ENTITY_IRI> <PROPERTY_IRI> ?partner . "
         "OPTIONAL { ?partner <http://www.w3.org/2000/01/rdf-schema#label> "
-        "?label } }"
+        "?label } }. For multi-hop chains use SPARQL property paths: a fixed "
+        "two-hop step is <ENTITY_IRI> <PROP>/<PROP> ?end (three-hop: "
+        "<PROP>/<PROP>/<PROP>); a chain of any length is <ENTITY_IRI> <PROP>+ "
+        "?ancestor. Example (conjugate base of the conjugate base): SELECT ?end "
+        "?label WHERE { <ENTITY_IRI> "
+        "<http://purl.obolibrary.org/obo/RO_0018034>/"
+        "<http://purl.obolibrary.org/obo/RO_0018034> ?end . OPTIONAL { ?end "
+        "<http://www.w3.org/2000/01/rdf-schema#label> ?label } }"
     ),
     "flat_search": (
         "Rank prose chunks (label + definition) by relevance. Text only, no "
@@ -53,8 +60,15 @@ TOOL_DESCRIPTIONS: dict[str, str] = {
         "deriving it by hand."
     ),
     "reason": (
-        "OWL-DL reasoning over the cartridge: check_consistency, subsumption. "
-        "Use for class-hierarchy questions such as whether X is a kind of Y."
+        "Reasoning over the cartridge. Ops: check_consistency; subsumption "
+        "(args {sub, sup}) for OWL-DL entailment of whether X is a kind of Y; "
+        "and hierarchy_path (args {sub, sup}) which returns the shortest "
+        "asserted rdfs:subClassOf witness as {entailed, path, hop_count}. "
+        "Prefer hierarchy_path for named-class taxonomy questions (e.g. is this "
+        "reaction class a descendant of that family, and by how many steps) — "
+        "it returns the exact ancestor chain fast without full OWL "
+        "classification. Use subsumption when you need inferred (not just "
+        "asserted) entailment."
     ),
     "assert": (
         "Stage new triples into your authored graph with pending provenance. "

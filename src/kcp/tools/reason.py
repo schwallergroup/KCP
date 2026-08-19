@@ -26,10 +26,11 @@ from kcp.reasoner import (
     check_subsumption,
     classify_cartridge,
     materialize_inferred,
+    named_class_hierarchy_path,
 )
 from kcp.store import KcpStore
 
-VALID_OPS = ("check_consistency", "subsumption")
+VALID_OPS = ("check_consistency", "subsumption", "hierarchy_path")
 
 
 def _op_check_consistency(
@@ -67,9 +68,29 @@ def _op_subsumption(
     return ok({"entailed": entailed})
 
 
+def _op_hierarchy_path(
+    store: KcpStore,
+    cartridge: Cartridge,
+    args: dict[str, Any],
+) -> dict[str, Any]:
+    del store  # graph read-only; no inferred materialization for this fast op
+    sub = args.get("sub")
+    sup = args.get("sup")
+    if not isinstance(sub, str) or not sub.strip():
+        return err("bad_request", "args.sub must be a non-empty string (IRI or prefix:local)")
+    if not isinstance(sup, str) or not sup.strip():
+        return err("bad_request", "args.sup must be a non-empty string (IRI or prefix:local)")
+    try:
+        result = named_class_hierarchy_path(cartridge, sub, sup)
+    except ValueError as exc:
+        return err("bad_request", str(exc))
+    return ok(result)
+
+
 _DISPATCH = {
     "check_consistency": _op_check_consistency,
     "subsumption": _op_subsumption,
+    "hierarchy_path": _op_hierarchy_path,
 }
 
 

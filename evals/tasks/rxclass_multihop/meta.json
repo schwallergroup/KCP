@@ -1,0 +1,24 @@
+{
+  "domain": "rxclass_multihop",
+  "cartridge": "rxclass-core",
+  "generator": "scripts/build_rxclass_multihop_tasks.py",
+  "n_tasks": 160,
+  "n_2hop": 80,
+  "n_3hop": 80,
+  "families_2hop": {
+    "mh-rx-bool-pos": 27,
+    "mh-rx-bool-neg": 27,
+    "mh-rx-choice": 26
+  },
+  "families_3hop": {
+    "mh-rx-bool-pos": 27,
+    "mh-rx-bool-neg": 27,
+    "mh-rx-choice": 26
+  },
+  "target_branch_hints": [
+    "coupl",
+    "acylation",
+    "arylation",
+    "rearrang"
+  ]
+}

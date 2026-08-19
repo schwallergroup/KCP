@@ -86,9 +86,16 @@ def run_agent_task(
     tokens_out = 0
     n_calls = 0
     tool_latency: dict[str, list[float]] = {}
+    tool_trace: list[dict[str, Any]] = []
     meta_extra: dict[str, Any] = {
         "expect": task.get("expect") or {},
         "reasoning": getattr(backbone, "reasoning", "off"),
+        # Ordered per-item tool trace + coarse strategy flags. Flags are updated
+        # in place as calls happen, so every return path reports them.
+        "tool_trace": tool_trace,
+        "used_reason": False,
+        "used_graph_query": False,
+        "used_hierarchy_path": False,
     }
 
     try:
@@ -135,6 +142,30 @@ def run_agent_task(
                     result = dispatcher.call(tc["name"], tc["arguments"])
                     dt = time.perf_counter() - t_tool0
                     tool_latency.setdefault(tc["name"], []).append(dt)
+                    args = tc.get("arguments") or {}
+                    op = args.get("op") if isinstance(args, dict) else None
+                    outcome_ok = bool(
+                        isinstance(result, dict) and result.get("ok", True)
+                    )
+                    tool_trace.append(
+                        {
+                            "step": n_calls,
+                            "tool": tc["name"],
+                            "args": args,
+                            "ok": outcome_ok,
+                            "error": (
+                                (result.get("error") or {}).get("code")
+                                if isinstance(result, dict) and not outcome_ok
+                                else None
+                            ),
+                        }
+                    )
+                    if tc["name"] == "graph_query":
+                        meta_extra["used_graph_query"] = True
+                    if tc["name"] == "reason":
+                        meta_extra["used_reason"] = True
+                        if op == "hierarchy_path":
+                            meta_extra["used_hierarchy_path"] = True
                     messages.append(
                         {
                             "role": "tool",
