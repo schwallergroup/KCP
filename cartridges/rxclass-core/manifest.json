@@ -1,0 +1,107 @@
+{
+  "id": "rxclass-core",
+  "version": "0.1.0",
+  "domain": "rxclass",
+  "name": "rxclass-core (ReactionClassifier taxonomy)",
+  "description": "Template/mechanism taxonomy materialized from ReactionClassifier dotted codes + exact/generalised SMIRKS. Separate from RXNO.",
+  "namespaces": {
+    "rxc": "https://kcp.dev/rxclass#",
+    "kcp": "https://kcp.dev/schema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#"
+  },
+  "vocabulary": {
+    "class_count": 14060,
+    "key_classes": [
+      "C_1_3",
+      "C_1_3_1",
+      "C_1_3_5",
+      "C_1_3_5_80",
+      "C_1_3_1_2",
+      "C_2_1_2",
+      "C_2_1_2_1"
+    ],
+    "object_properties": [
+      {
+        "iri": "rdfs:subClassOf"
+      }
+    ],
+    "data_properties": [
+      {
+        "iri": "https://kcp.dev/rxclass#code",
+        "datatype": "xsd:string"
+      },
+      {
+        "iri": "https://kcp.dev/rxclass#hasFunctionalGroup",
+        "datatype": "xsd:string"
+      },
+      {
+        "iri": "https://kcp.dev/rxclass#hasMechanism",
+        "datatype": "xsd:string"
+      },
+      {
+        "iri": "https://kcp.dev/rxclass#smirks",
+        "datatype": "xsd:string"
+      }
+    ]
+  },
+  "reasoning": {
+    "owl_profile": "EL",
+    "reasoners": [
+      "ELK"
+    ],
+    "capabilities": [
+      "consistency",
+      "subsumption"
+    ],
+    "materialize_on_load": false,
+    "note": "HermiT skipped on the full 14k-class tree (slow). Hierarchy is prefix-closed and consistent by construction."
+  },
+  "representations": [
+    {
+      "name": "LABEL",
+      "validator": "identity",
+      "property": "rdfs:label"
+    },
+    {
+      "name": "SMIRKS",
+      "validator": "identity",
+      "property": "https://kcp.dev/rxclass#smirks"
+    }
+  ],
+  "retrieval": {
+    "vector_index": true,
+    "embedding_model": null,
+    "indexed_fields": [
+      "rdfs:label",
+      "https://kcp.dev/rxclass#smirks"
+    ]
+  },
+  "knowledge_building_contract": {
+    "writable": true,
+    "target_graph_pattern": "kcp:authored/{session_id}",
+    "allowed_predicates": [
+      "kcp:hasNote",
+      "kcp:relatedTo",
+      "rdf:type",
+      "rdfs:label"
+    ],
+    "forbidden": [
+      "rdfs:subClassOf",
+      "owl:equivalentClass"
+    ],
+    "validation_pipeline": [
+      "shacl",
+      "owl_consistency"
+    ],
+    "provenance_required": true,
+    "min_confidence_to_query": 0.0
+  },
+  "summary_ref": "summary.md",
+  "provenance": {
+    "source": "taxonomy.json, class_to_templates.json, granularity_examples.json, granularity_examples_medchem.json",
+    "license": "MIT",
+    "built_by": "kcp-builder 0.1.0",
+    "attribution": "ReactionClassifier (https://github.com/schwallergroup/ReactionClassifier) MIT License, Daniel Armstrong / schwallergroup"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "LABEL": {
+    "validator": "identity",
+    "property": "rdfs:label"
+  },
+  "SMIRKS": {
+    "validator": "identity",
+    "property": "https://kcp.dev/rxclass#smirks",
+    "note": "Reaction SMARTS/SMIRKS; do not RDKit-canonicalize"
+  }
+}
