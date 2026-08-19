@@ -1,0 +1,22 @@
+# Conda environment for the Knowledge Cartridge Protocol (KCP).
+#
+#   conda env create -f src/environment.yml
+#   conda activate kcp
+#
+# Conda provides Python, RDKit, and a Java runtime (HermiT — used by the
+# `reason` tool and the builder's consistency gate — needs a JRE on PATH).
+# The remaining Python deps and the `kcp` package itself are installed via pip
+# in editable mode, so the version pins stay single-sourced in pyproject.toml.
+name: kcp
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - openjdk>=17        # JRE on PATH for HermiT (reason tool + build gate)
+  - rdkit>=2023.9.1    # cheminformatics; installs cleanly from conda-forge
+  - pip
+  - pip:
+      # Installs the KCP package plus its runtime, dev, and live extras
+      # (mcp, pyoxigraph, rdflib, pyshacl, pydantic, owlready2, pytest,
+      #  openai, matplotlib) from pyproject.toml. Run from the repo root.
+      - -e ".[dev,live]"
