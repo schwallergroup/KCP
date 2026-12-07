@@ -1,0 +1,12 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix mini: <https://kcp.dev/mini-test#> .
+
+mini:ChemicalEntityLabelShape a sh:NodeShape ;
+    sh:targetClass mini:ChemicalEntity ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:datatype <http://www.w3.org/2001/XMLSchema#string> ;
+        sh:message "Every ChemicalEntity must have an rdfs:label." ;
+    ] .

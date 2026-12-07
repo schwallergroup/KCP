@@ -1,0 +1,59 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/> .
+@prefix mini: <https://kcp.dev/chebi-mini#> .
+
+# Real ChEBI individuals (hand subset).
+chebi:CHEBI_15377 a chebi:CHEBI_33579 ;
+    rdfs:label "water" ;
+    mini:smiles "O" ;
+    mini:chebiId "CHEBI:15377" .
+
+chebi:CHEBI_16236 a chebi:CHEBI_33822 ;
+    rdfs:label "ethanol" ;
+    mini:smiles "CCO" ;
+    mini:chebiId "CHEBI:16236" .
+
+chebi:CHEBI_15366 a chebi:CHEBI_33575 ;
+    rdfs:label "acetic acid" ;
+    mini:smiles "CC(=O)O" ;
+    mini:chebiId "CHEBI:15366" .
+
+chebi:CHEBI_15365 a chebi:CHEBI_33575 ;
+    rdfs:label "acetylsalicylic acid" ;
+    mini:smiles "CC(=O)Oc1ccccc1C(=O)O" ;
+    mini:chebiId "CHEBI:15365" .
+
+chebi:CHEBI_16134 a chebi:CHEBI_23367 ;
+    rdfs:label "ammonia" ;
+    mini:smiles "N" ;
+    mini:chebiId "CHEBI:16134" .
+
+chebi:CHEBI_30031 a chebi:CHEBI_23367 ;
+    rdfs:label "acetate" ;
+    mini:smiles "CC(=O)[O-]" ;
+    mini:chebiId "CHEBI:30031" .
+
+chebi:CHEBI_17790 a chebi:CHEBI_33822 ;
+    rdfs:label "methanol" ;
+    mini:smiles "CO" ;
+    mini:chebiId "CHEBI:17790" .
+
+mini:solvent a mini:SolventRole, mini:Role ;
+    rdfs:label "solvent" .
+
+mini:drug a mini:Role ;
+    rdfs:label "drug" .
+
+mini:acid_role a mini:Role ;
+    rdfs:label "Bronsted acid" .
+
+# Relations
+chebi:CHEBI_15377 mini:hasRole mini:solvent .
+chebi:CHEBI_16236 mini:hasRole mini:solvent .
+chebi:CHEBI_17790 mini:hasRole mini:solvent .
+chebi:CHEBI_15365 mini:hasRole mini:drug .
+chebi:CHEBI_15366 mini:hasRole mini:acid_role .
+chebi:CHEBI_15366 mini:conjugateAcidOf chebi:CHEBI_30031 .
+chebi:CHEBI_15365 mini:hasPart chebi:CHEBI_15366 .

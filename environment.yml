@@ -1,0 +1,16 @@
+# Conda environment for KCP. Conda supplies Python, RDKit and a Java runtime
+# (HermiT, used by the `reason` tool and the builder's consistency gate, needs a
+# JRE on PATH); everything else is installed from pyproject.toml.
+#
+#   conda env create -f environment.yml && conda activate kcp
+name: kcp
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - openjdk>=17
+  - rdkit>=2023.9.1
+  - graphviz  # optional: `dot` for the trace-analysis graphs
+  - pip
+  - pip:
+      - -e ".[bench,dev]"

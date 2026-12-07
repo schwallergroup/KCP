@@ -1,0 +1,9 @@
+{
+  "representations": [
+    {
+      "name": "SMILES",
+      "validator": "rdkit.canonicalize",
+      "property": "mini:smiles"
+    }
+  ]
+}

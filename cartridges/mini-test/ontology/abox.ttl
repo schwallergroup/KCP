@@ -1,0 +1,82 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix mini: <https://kcp.dev/mini-test#> .
+
+# --- Individuals with SMILES (4) ---
+mini:water a mini:Solvent, mini:Molecule ;
+    rdfs:label "water" ;
+    mini:smiles "O" ;
+    mini:molarMass 18.015 .
+
+mini:ethanol a mini:Solvent, mini:Molecule ;
+    rdfs:label "ethanol" ;
+    mini:smiles "CCO" ;
+    mini:molarMass 46.07 .
+
+mini:acetic_acid a mini:Acid, mini:Molecule ;
+    rdfs:label "acetic acid" ;
+    mini:smiles "CC(=O)O" ;
+    mini:molarMass 60.05 .
+
+mini:aspirin a mini:Molecule ;
+    rdfs:label "aspirin" ;
+    mini:smiles "CC(=O)Oc1ccccc1C(=O)O" ;
+    mini:molarMass 180.16 .
+
+# --- Other individuals (16) → 20 total ---
+mini:ammonia a mini:Base, mini:Molecule ;
+    rdfs:label "ammonia" .
+
+mini:hcl a mini:Acid ;
+    rdfs:label "hydrochloric acid" .
+
+mini:naoh a mini:Base ;
+    rdfs:label "sodium hydroxide" .
+
+mini:benzene a mini:Molecule ;
+    rdfs:label "benzene" .
+
+mini:toluene a mini:Molecule, mini:Solvent ;
+    rdfs:label "toluene" .
+
+mini:acetone a mini:Solvent, mini:Molecule ;
+    rdfs:label "acetone" .
+
+mini:pd_c a mini:Catalyst ;
+    rdfs:label "palladium on carbon" .
+
+mini:nbs a mini:Reagent ;
+    rdfs:label "N-bromosuccinimide" .
+
+mini:hydroxyl a mini:FunctionalGroup ;
+    rdfs:label "hydroxyl" .
+
+mini:carboxyl a mini:FunctionalGroup ;
+    rdfs:label "carboxyl" .
+
+mini:ester a mini:FunctionalGroup ;
+    rdfs:label "ester" .
+
+mini:nucleophile a mini:Role ;
+    rdfs:label "nucleophile" .
+
+mini:electrophile a mini:Role ;
+    rdfs:label "electrophile" .
+
+mini:esterification a mini:Reaction ;
+    rdfs:label "esterification" .
+
+mini:hydrolysis a mini:Reaction ;
+    rdfs:label "hydrolysis" .
+
+mini:hydrogenation a mini:Reaction ;
+    rdfs:label "hydrogenation" .
+
+# --- A few relations ---
+mini:ethanol mini:hasFunctionalGroup mini:hydroxyl .
+mini:acetic_acid mini:hasFunctionalGroup mini:carboxyl .
+mini:aspirin mini:hasFunctionalGroup mini:ester .
+mini:acetic_acid mini:participatesIn mini:esterification .
+mini:ethanol mini:participatesIn mini:esterification .
+mini:water mini:hasRole mini:nucleophile .

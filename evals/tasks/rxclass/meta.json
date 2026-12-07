@@ -1,0 +1,21 @@
+{
+  "source": "ReactionClassifier taxonomy.json + class_to_templates.json + granularity_examples.json",
+  "cartridge": "rxclass-core",
+  "domain": "rxclass",
+  "fairness": {
+    "closed_book_must_have_a_chance": true,
+    "gold_is_chemistry_strings": true,
+    "grounding_iris_not_required_for_correct": true,
+    "reject_if": [
+      "question mentions dotted codes, IRIs, taxonomy, ontology, cartridge, ReactionClassifier, label of, or cond:",
+      "gold is a class code",
+      "SMIRKS items omit the pattern",
+      "mechanism items omit the reactant pair / transformation name"
+    ]
+  },
+  "do_not_cite_until_promoted": false,
+  "promoted": "2026-08-14",
+  "n_candidates": 80,
+  "n_tasks": 80,
+  "families": ["f1-smirks-fg", "f2-snar-yesno", "f3-named-family", "f4-mechanism-contrast"]
+}

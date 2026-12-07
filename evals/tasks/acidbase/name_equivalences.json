@@ -1,0 +1,1047 @@
+{
+ "source": "data/chebi.owl",
+ "note": "Equivalence classes for acid-base grading, from full ChEBI so the table is neutral between closed-book, flat-RAG and cartridge arms.",
+ "n_entities": 50,
+ "n_names": 564,
+ "missing_iris": [],
+ "ambiguous_names": {
+  "o-cresol sulfate": [
+   "http://purl.obolibrary.org/obo/CHEBI_133089",
+   "http://purl.obolibrary.org/obo/CHEBI_133090"
+  ],
+  "rubrofusarin": [
+   "http://purl.obolibrary.org/obo/CHEBI_145894",
+   "http://purl.obolibrary.org/obo/CHEBI_8908"
+  ],
+  "diphosphate": [
+   "http://purl.obolibrary.org/obo/CHEBI_18361",
+   "http://purl.obolibrary.org/obo/CHEBI_33019"
+  ],
+  "pyrophosphate": [
+   "http://purl.obolibrary.org/obo/CHEBI_18361",
+   "http://purl.obolibrary.org/obo/CHEBI_29888"
+  ],
+  "phosphate": [
+   "http://purl.obolibrary.org/obo/CHEBI_18367",
+   "http://purl.obolibrary.org/obo/CHEBI_43474"
+  ],
+  "tetradecasphinganine": [
+   "http://purl.obolibrary.org/obo/CHEBI_71010",
+   "http://purl.obolibrary.org/obo/CHEBI_71046"
+  ]
+ },
+ "entities": {
+  "http://purl.obolibrary.org/obo/CHEBI_100147": {
+   "label": "nalidixic acid",
+   "exact_synonyms": [
+    "1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylic acid"
+   ],
+   "related_synonyms": [
+    "1,4-dihydro-1-ethyl-7-methyl-4-oxo-1,8-naphthyridine-3-carboxylic acid",
+    "1-Aethyl-7-methyl-1,8-naphthyridin-4-on-3-karbonsaeure",
+    "1-Ethyl-7-methyl-4-oxo-1,4-dihydro-[1,8]naphthyridine-3-carboxylic acid",
+    "1-ethyl-1,4-dihydro-7-methyl-4-oxo-1,8-naphthyridine-3-carboxylic acid",
+    "1-ethyl-7-methyl-1,4-dihydro-1,8-naphthyridin-4-one-3-carboxylic acid",
+    "1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylic acid",
+    "3-carboxy-1-ethyl-7-methyl-1,8-naphthyridin-4-one",
+    "NALIDIXIC ACID",
+    "Nalidixic acid",
+    "acide nalidixique",
+    "acido nalidixico",
+    "acidum nalidixicum",
+    "nalidixic acid"
+   ],
+   "smiles": "CCn1cc(C(=O)O)c(=O)c2ccc(C)nc21",
+   "inchikey": "MHWLWQUZZRMNGJ-UHFFFAOYSA-N",
+   "formula": "C12H12N2O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_100241": {
+   "label": "ciprofloxacin",
+   "exact_synonyms": [
+    "1-cyclopropyl-6-fluoro-4-oxo-7-(piperazin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid"
+   ],
+   "related_synonyms": [
+    "1-CYCLOPROPYL-6-FLUORO-4-OXO-7-PIPERAZIN-1-YL-1,4-DIHYDROQUINOLINE-3-CARBOXYLIC ACID",
+    "1-Cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-yl-1,4-dihydro-quinoline-3-carboxylic acid",
+    "1-Cyclopropyl-6-fluoro-7-(4-methyl-piperazin-1-yl)-4-oxo-1,4-dihydro-quinoline-3-carboxylic acid",
+    "1-cyclopropyl-6-fluoro-1,4-dihydro-4-oxo-7-(1-piperazinyl)-3-quinolinecarboxylic acid",
+    "1-cyclopropyl-6-fluoro-4-oxo-7-(piperazin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid",
+    "1-cyclopropyl-6-fluoro-4-oxo-7-piperazin-1-ylquinoline-3-carboxylic acid",
+    "1-cyclopropyl-6-fluoro-7-hexahydro-1-pyrazinyl-4-oxo-1,4-dihydro-3-quinolinecarboxylic acid",
+    "Ciprofloxacin",
+    "ciprofloxacin",
+    "ciprofloxacine",
+    "ciprofloxacino",
+    "ciprofloxacinum"
+   ],
+   "smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O",
+   "inchikey": "MYSWGUAQZAJSOK-UHFFFAOYSA-N",
+   "formula": "C17H18FN3O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_133089": {
+   "label": "o-cresol hydrogen sulfate",
+   "exact_synonyms": [
+    "2-methylphenyl hydrogen sulfate"
+   ],
+   "related_synonyms": [
+    "(2-Methylphenyl) sulfate",
+    "2-methylphenyl hydrogen sulfate",
+    "Sulfuric acid, mono-o-tolyl ester",
+    "o-Methylphenyl sulfate",
+    "o-Tolyl sulfate",
+    "o-cresol sulfate",
+    "o-cresolsulfuric acid"
+   ],
+   "smiles": "Cc1ccccc1OS(=O)(=O)O",
+   "inchikey": "CYGSXDXRHXMAOV-UHFFFAOYSA-N",
+   "formula": "C7H8O4S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_133090": {
+   "label": "o-cresol sulfate",
+   "exact_synonyms": [
+    "2-methylphenyl sulfate"
+   ],
+   "related_synonyms": [
+    "2-methylphenyl sulfate"
+   ],
+   "smiles": "Cc1ccccc1OS(=O)(=O)[O-]",
+   "inchikey": "CYGSXDXRHXMAOV-UHFFFAOYSA-M",
+   "formula": "C7H7O4S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_145227": {
+   "label": "tauroursocholic acid",
+   "exact_synonyms": [
+    "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethanesulfonic acid"
+   ],
+   "related_synonyms": [
+    "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethane-1-sulfonic acid",
+    "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethanesulfonic acid",
+    "N-(3alpha,7beta,12alpha-trihydroxy-5beta-cholan-24-oyl)-taurine"
+   ],
+   "smiles": "[H][C@@]12C[C@H](O)CC[C@]1(C)[C@@]1([H])C[C@H](O)[C@@]3(C)[C@@]([H])(CC[C@]3([H])[C@H](C)CCC(=O)NCCS(=O)(=O)O)[C@]1([H])[C@@H](O)C2",
+   "inchikey": "WBWWGRHZICKQGZ-FREJXKSPSA-N",
+   "formula": "C26H45NO7S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_145894": {
+   "label": "rubrofusarin(1-)",
+   "exact_synonyms": [
+    "6-hydroxy-8-methoxy-2-methyl-4-oxo-4H-benzo[g]chromen-5-olate"
+   ],
+   "related_synonyms": [
+    "6-hydroxy-8-methoxy-2-methyl-4-oxo-4H-benzo[g]chromen-5-olate",
+    "6-hydroxy-8-methoxy-2-methyl-4-oxo-4H-naphtho[2,3-b]pyran-5-olate",
+    "rubrofusarin"
+   ],
+   "smiles": "COc1cc(O)c2c([O-])c3c(=O)cc(C)oc3cc2c1",
+   "inchikey": "FPNKCZKRICBAKG-UHFFFAOYSA-M",
+   "formula": "C15H11O5"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_146213": {
+   "label": "tauroursocholate",
+   "exact_synonyms": [
+    "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethanesulfonate"
+   ],
+   "related_synonyms": [
+    "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethane-1-sulfonate",
+    "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethanesulfonate"
+   ],
+   "smiles": "[H][C@@]12C[C@H](O)CC[C@]1(C)[C@@]1([H])C[C@H](O)[C@@]3(C)[C@@]([H])(CC[C@]3([H])[C@H](C)CCC(=O)NCCS(=O)(=O)[O-])[C@]1([H])[C@@H](O)C2",
+   "inchikey": "WBWWGRHZICKQGZ-FREJXKSPSA-M",
+   "formula": "C26H44NO7S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_15361": {
+   "label": "pyruvate",
+   "exact_synonyms": [
+    "2-oxopropanoate"
+   ],
+   "related_synonyms": [
+    "2-oxopropanoate",
+    "2-oxopropanoic acid, ion(1-)",
+    "pyruvate"
+   ],
+   "smiles": "CC(=O)C(=O)[O-]",
+   "inchikey": "LCTONWCANYUPML-UHFFFAOYSA-M",
+   "formula": "C3H3O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_15366": {
+   "label": "acetic acid",
+   "exact_synonyms": [
+    "ACETIC ACID",
+    "Acetic acid",
+    "acetic acid"
+   ],
+   "related_synonyms": [
+    "ACETIC ACID",
+    "AcOH",
+    "Acetic acid",
+    "CH3-COOH",
+    "CH3CO2H",
+    "E 260",
+    "E-260",
+    "E260",
+    "Essigsaeure",
+    "Ethanoic acid",
+    "Ethylic acid",
+    "HOAc",
+    "INS No. 260",
+    "MeCO2H",
+    "MeCOOH",
+    "Methanecarboxylic acid",
+    "acetic acid",
+    "acide acetique",
+    "ethoic acid"
+   ],
+   "smiles": "CC(=O)O",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "formula": "C2H4O2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_15377": {
+   "label": "water",
+   "exact_synonyms": [
+    "WATER",
+    "Water",
+    "oxidane",
+    "water"
+   ],
+   "related_synonyms": [
+    "BOUND WATER",
+    "H(2)O",
+    "H2O",
+    "HOH",
+    "WATER",
+    "Wasser",
+    "Water",
+    "[OH2]",
+    "acqua",
+    "agua",
+    "aqua",
+    "dihydridooxygen",
+    "dihydrogen oxide",
+    "eau",
+    "hydrogen hydroxide",
+    "oxidane",
+    "water"
+   ],
+   "smiles": "[H]O[H]",
+   "inchikey": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+   "formula": "H2O"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_15428": {
+   "label": "glycine",
+   "exact_synonyms": [
+    "Aminoacetic acid",
+    "GLYCINE",
+    "Glycine",
+    "aminoacetic acid",
+    "glycine"
+   ],
+   "related_synonyms": [
+    "Aminoacetic acid",
+    "Aminoessigsaeure",
+    "G",
+    "GLYCINE",
+    "Gly",
+    "Glycin",
+    "Glycine",
+    "Glycocoll",
+    "Glykokoll",
+    "Glyzin",
+    "H2N-CH2-COOH",
+    "Hgly",
+    "Leimzucker",
+    "aminoacetic acid",
+    "aminoethanoic acid",
+    "glycine"
+   ],
+   "smiles": "NCC(=O)O",
+   "inchikey": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+   "formula": "C2H5NO2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_15740": {
+   "label": "formate",
+   "exact_synonyms": [
+    "formate"
+   ],
+   "related_synonyms": [
+    "HCO2 anion",
+    "aminate",
+    "formate",
+    "formiate",
+    "formic acid, ion(1-)",
+    "formylate",
+    "hydrogen carboxylate",
+    "methanoate"
+   ],
+   "smiles": "[H]C(=O)[O-]",
+   "inchikey": "BDAGIHXWWSANSR-UHFFFAOYSA-M",
+   "formula": "CHO2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_15882": {
+   "label": "phenol",
+   "exact_synonyms": [
+    "PHENOL",
+    "Phenol",
+    "phenol"
+   ],
+   "related_synonyms": [
+    "Benzenol",
+    "Carbolsaeure",
+    "Hydroxybenzene",
+    "Karbolsaeure",
+    "Oxybenzene",
+    "PHENOL",
+    "PhOH",
+    "Phenic acid",
+    "Phenol",
+    "Phenylic acid",
+    "Phenylic alcohol",
+    "acide carbolique",
+    "acide phenique",
+    "carbolic acid",
+    "phenol"
+   ],
+   "smiles": "Oc1ccccc1",
+   "inchikey": "ISWSIDIOOBJBQZ-UHFFFAOYSA-N",
+   "formula": "C6H6O"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_16134": {
+   "label": "ammonia",
+   "exact_synonyms": [
+    "AMMONIA",
+    "Ammonia",
+    "ammonia",
+    "azane"
+   ],
+   "related_synonyms": [
+    "AMMONIA",
+    "Ammonia",
+    "Ammoniak",
+    "NH3",
+    "R-717",
+    "[NH3]",
+    "ammonia",
+    "ammoniac",
+    "amoniaco",
+    "azane",
+    "spirit of hartshorn"
+   ],
+   "smiles": "[H]N([H])[H]",
+   "inchikey": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+   "formula": "H3N"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_16150": {
+   "label": "benzoate",
+   "exact_synonyms": [
+    "benzoate"
+   ],
+   "related_synonyms": [
+    "Benzenecarboxylate",
+    "Benzeneformate",
+    "Benzenemethanoate",
+    "Phenylcarboxylate",
+    "Phenylformate",
+    "benzoate",
+    "benzoate anion",
+    "benzoic acid, ion(1-)"
+   ],
+   "smiles": "O=C([O-])c1ccccc1",
+   "inchikey": "WPYMKLBDIGXBTP-UHFFFAOYSA-M",
+   "formula": "C7H5O2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_16189": {
+   "label": "sulfate",
+   "exact_synonyms": [
+    "Sulfate",
+    "sulfate",
+    "tetraoxidosulfate(2-)",
+    "tetraoxosulfate(2-)",
+    "tetraoxosulfate(VI)"
+   ],
+   "related_synonyms": [
+    "SO4(2-)",
+    "SULFATE ION",
+    "Sulfate",
+    "Sulfate anion(2-)",
+    "Sulfate dianion",
+    "Sulfate(2-)",
+    "Sulfuric acid ion(2-)",
+    "[SO4](2-)",
+    "sulfate",
+    "sulphate",
+    "sulphate ion",
+    "tetraoxidosulfate(2-)",
+    "tetraoxosulfate(2-)",
+    "tetraoxosulfate(VI)"
+   ],
+   "smiles": "O=S(=O)([O-])[O-]",
+   "inchikey": "QAOWNCQODCNURD-UHFFFAOYSA-L",
+   "formula": "O4S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_16236": {
+   "label": "ethanol",
+   "exact_synonyms": [
+    "ETHANOL",
+    "Ethanol",
+    "ethanol"
+   ],
+   "related_synonyms": [
+    "1-hydroxyethane",
+    "Aethanol",
+    "Aethylalkohol",
+    "Alkohol",
+    "C2H5OH",
+    "Dehydrated ethanol",
+    "ETHANOL",
+    "EtOH",
+    "Ethanol",
+    "Ethyl alcohol",
+    "Methylcarbinol",
+    "[CH2Me(OH)]",
+    "[OEtH]",
+    "alcohol",
+    "alcohol etilico",
+    "alcool ethylique",
+    "etanol",
+    "ethanol",
+    "hydroxyethane",
+    "spiritus vini"
+   ],
+   "smiles": "CCO",
+   "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+   "formula": "C2H6O"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_17544": {
+   "label": "hydrogencarbonate",
+   "exact_synonyms": [
+    "Hydrogencarbonate",
+    "hydrogen(trioxidocarbonate)(1-)",
+    "hydrogencarbonate",
+    "hydrogencarbonate(1-)",
+    "hydrogentrioxocarbonate(1-)",
+    "hydrogentrioxocarbonate(IV)",
+    "hydroxidodioxidocarbonate(1-)"
+   ],
+   "related_synonyms": [
+    "Acid carbonate",
+    "BICARBONATE ION",
+    "Bicarbonate",
+    "HCO3(-)",
+    "HCO3-",
+    "Hydrogencarbonate",
+    "[CO2(OH)](-)",
+    "hydrogen carbonate",
+    "hydrogen(trioxidocarbonate)(1-)",
+    "hydrogencarbonate",
+    "hydrogencarbonate(1-)",
+    "hydrogentrioxocarbonate(1-)",
+    "hydrogentrioxocarbonate(IV)",
+    "hydroxidodioxidocarbonate(1-)"
+   ],
+   "smiles": "O=C([O-])O",
+   "inchikey": "BVKZGUZCCUSVTD-UHFFFAOYSA-M",
+   "formula": "CHO3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_18361": {
+   "label": "diphosphate(4-)",
+   "exact_synonyms": [
+    "DIPHOSPHATE",
+    "diphosphate",
+    "mu-oxido-bis(trioxidophosphate)(4-)",
+    "mu-oxo-hexaoxodiphosphate"
+   ],
+   "related_synonyms": [
+    "DIPHOSPHATE",
+    "Diphosphat",
+    "Diphosphate",
+    "P2O7(4-)",
+    "PPi",
+    "Pyrophosphat",
+    "Pyrophosphate",
+    "[O3POPO3](4-)",
+    "diphosphate",
+    "mu-oxido-bis(trioxidophosphate)(4-)",
+    "mu-oxo-hexaoxodiphosphate",
+    "pyrophosphate ion"
+   ],
+   "smiles": "O=P([O-])([O-])OP(=O)([O-])[O-]",
+   "inchikey": "XPPKVPWEQAFLFU-UHFFFAOYSA-J",
+   "formula": "O7P2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_18367": {
+   "label": "phosphate(3-)",
+   "exact_synonyms": [
+    "Phosphate",
+    "phosphate",
+    "tetraoxidophosphate(3-)",
+    "tetraoxophosphate(3-)",
+    "tetraoxophosphate(V)"
+   ],
+   "related_synonyms": [
+    "Orthophosphate",
+    "PHOSPHATE ION",
+    "PO4(3-)",
+    "Phosphate",
+    "[PO4](3-)",
+    "phosphate",
+    "tetraoxidophosphate(3-)",
+    "tetraoxophosphate(3-)",
+    "tetraoxophosphate(V)"
+   ],
+   "smiles": "O=P([O-])([O-])[O-]",
+   "inchikey": "NBIIXXVUZAFLBC-UHFFFAOYSA-K",
+   "formula": "O4P"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_192486": {
+   "label": "ciprofloxacin(1+)",
+   "exact_synonyms": [
+    "4-(3-carboxy-1-cyclopropyl-6-fluoro-4-oxo-1,4-dihydroquinolin-7-yl)piperazin-1-ium"
+   ],
+   "related_synonyms": [
+    "4-(3-carboxy-1-cyclopropyl-6-fluoro-4-oxo-1,4-dihydroquinolin-7-yl)piperazin-1-ium",
+    "ciprofloxacin cation"
+   ],
+   "smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CC[NH2+]CC3)c(F)cc2c1=O",
+   "inchikey": "MYSWGUAQZAJSOK-UHFFFAOYSA-O",
+   "formula": "C17H19FN3O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_24996": {
+   "label": "lactate",
+   "exact_synonyms": [
+    "2-hydroxypropanoate"
+   ],
+   "related_synonyms": [
+    "2-hydroxypropanoate",
+    "2-hydroxypropanoic acid, ion(1-)",
+    "2-hydroxypropionate",
+    "MeCH(OH)CO2 anion",
+    "b-lactate",
+    "beta-lactate",
+    "lactate"
+   ],
+   "smiles": "CC(O)C(=O)[O-]",
+   "inchikey": "JVTAAEKCZFNVCJ-UHFFFAOYSA-M",
+   "formula": "C3H5O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_26836": {
+   "label": "sulfuric acid",
+   "exact_synonyms": [
+    "dihydrogen tetraoxosulfate",
+    "dihydroxidodioxidosulfur",
+    "hydrogen tetraoxosulfate(2-)",
+    "hydrogen tetraoxosulfate(VI)",
+    "sulfuric acid",
+    "tetraoxosulfuric acid"
+   ],
+   "related_synonyms": [
+    "Acide sulfurique",
+    "Acido sulfurico",
+    "Acidum sulfuricum",
+    "H2SO4",
+    "Schwefelsaeureloesungen",
+    "Sulfuric acid",
+    "[S(OH)2O2]",
+    "[SO2(OH)2]",
+    "dihydrogen tetraoxosulfate",
+    "dihydroxidodioxidosulfur",
+    "hydrogen tetraoxosulfate(2-)",
+    "hydrogen tetraoxosulfate(VI)",
+    "sulfuric acid",
+    "sulphuric acid",
+    "tetraoxosulfuric acid"
+   ],
+   "smiles": "[H]OS(=O)(=O)O[H]",
+   "inchikey": "QAOWNCQODCNURD-UHFFFAOYSA-N",
+   "formula": "H2O4S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_28938": {
+   "label": "ammonium",
+   "exact_synonyms": [
+    "ammonium",
+    "azanium"
+   ],
+   "related_synonyms": [
+    "Ammonium(1+)",
+    "NH(4)(+)",
+    "NH4(+)",
+    "NH4+",
+    "[NH4](+)",
+    "ammonium",
+    "ammonium cation",
+    "ammonium ion",
+    "azanium"
+   ],
+   "smiles": "[H][N+]([H])([H])[H]",
+   "inchikey": "QGZKDVFQNNGYKY-UHFFFAOYSA-O",
+   "formula": "H4N"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_28976": {
+   "label": "carbonic acid",
+   "exact_synonyms": [
+    "Carbonic acid",
+    "carbonic acid",
+    "dihydroxidooxidocarbon"
+   ],
+   "related_synonyms": [
+    "Carbonic acid",
+    "Dihydrogen carbonate",
+    "H2CO3",
+    "Koehlensaeure",
+    "[CO(OH)2]",
+    "carbonic acid",
+    "dihydroxidooxidocarbon"
+   ],
+   "smiles": "O=C(O)O",
+   "inchikey": "BVKZGUZCCUSVTD-UHFFFAOYSA-N",
+   "formula": "CH2O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_29337": {
+   "label": "azanide",
+   "exact_synonyms": [
+    "amide",
+    "azanide",
+    "dihydridonitrate(1-)"
+   ],
+   "related_synonyms": [
+    "NH2(-)",
+    "amide",
+    "azanide",
+    "dihydridonitrate(1-)"
+   ],
+   "smiles": "[H][N-][H]",
+   "inchikey": "HYGWNUKOUCZBND-UHFFFAOYSA-N",
+   "formula": "H2N"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_29340": {
+   "label": "hydridonitrate(2-)",
+   "exact_synonyms": [
+    "azanediide",
+    "hydridonitrate(2-)"
+   ],
+   "related_synonyms": [
+    "NH(2-)",
+    "azanediide",
+    "hydridonitrate(2-)",
+    "imide"
+   ],
+   "smiles": "[H][N-2]",
+   "inchikey": "DZQYTNGKSBCIOE-UHFFFAOYSA-N",
+   "formula": "HN"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_29412": {
+   "label": "oxonium",
+   "exact_synonyms": [
+    "aquahydrogen(1+)",
+    "oxidanium",
+    "oxonium",
+    "trihydridooxygen(1+)"
+   ],
+   "related_synonyms": [
+    "H3O(+)",
+    "Hydronium cation",
+    "Hydronium ion",
+    "[OH3](+)",
+    "aquahydrogen(1+)",
+    "oxidanium",
+    "oxonium",
+    "trihydridooxygen(1+)"
+   ],
+   "smiles": "[H][O+]([H])[H]",
+   "inchikey": "XLYOFNOQVPJJNP-UHFFFAOYSA-O",
+   "formula": "H3O"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_29888": {
+   "label": "diphosphoric acid",
+   "exact_synonyms": [
+    "1,5-dihydrido-2,4-dihydroxido-2,4-dioxido-1,3,5-trioxy-2,4-diphosphy-[5]catena",
+    "diphosphoric acid",
+    "mu-oxido-bis(dihydroxidooxidophosphorus)"
+   ],
+   "related_synonyms": [
+    "1,5-dihydrido-2,4-dihydroxido-2,4-dioxido-1,3,5-trioxy-2,4-diphosphy-[5]catena",
+    "Diphosphoric acid",
+    "Diphosphorsaeure",
+    "H4P2O7",
+    "PYROPHOSPHATE",
+    "Pyrophosphate",
+    "Pyrophosphoric acid",
+    "Pyrophosphorsaeure",
+    "[(HO)2P(O)OP(O)(OH)2]",
+    "acide diphosphorique",
+    "diphosphoric acid",
+    "mu-oxido-bis(dihydroxidooxidophosphorus)"
+   ],
+   "smiles": "O=P(O)(O)OP(=O)(O)O",
+   "inchikey": "XPPKVPWEQAFLFU-UHFFFAOYSA-N",
+   "formula": "H4O7P2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_30089": {
+   "label": "acetate",
+   "exact_synonyms": [
+    "acetate"
+   ],
+   "related_synonyms": [
+    "ACETATE ION",
+    "Azetat",
+    "CH3-COO(-)",
+    "Ethanoat",
+    "MeCO2 anion",
+    "acetate",
+    "acetic acid, ion(1-)",
+    "ethanoate"
+   ],
+   "smiles": "CC(=O)[O-]",
+   "inchikey": "QTBSBXVTEAMEQO-UHFFFAOYSA-M",
+   "formula": "C2H3O2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_30746": {
+   "label": "benzoic acid",
+   "exact_synonyms": [
+    "BENZOIC ACID",
+    "Benzoic acid",
+    "benzoic acid"
+   ],
+   "related_synonyms": [
+    "Aromatic carboxylic acid",
+    "BENZOIC ACID",
+    "Benzenecarboxylic acid",
+    "Benzeneformic acid",
+    "Benzenemethanoic acid",
+    "Benzoesaeure",
+    "Benzoic acid",
+    "Dracylic acid",
+    "E210",
+    "Phenylcarboxylic acid",
+    "Phenylformic acid",
+    "acide benzoique",
+    "benzoic acid"
+   ],
+   "smiles": "O=C(O)c1ccccc1",
+   "inchikey": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "formula": "C7H6O2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_30751": {
+   "label": "formic acid",
+   "exact_synonyms": [
+    "FORMIC ACID",
+    "Formic acid",
+    "formic acid"
+   ],
+   "related_synonyms": [
+    "Acide formique",
+    "Ameisensaeure",
+    "FORMIC ACID",
+    "Formic acid",
+    "H-COOH",
+    "HCO2H",
+    "HCOOH",
+    "Methanoic acid",
+    "aminic acid",
+    "bilorin",
+    "formic acid",
+    "formylic acid",
+    "hydrogen carboxylic acid",
+    "methoic acid"
+   ],
+   "smiles": "[H]C(=O)O",
+   "inchikey": "BDAGIHXWWSANSR-UHFFFAOYSA-N",
+   "formula": "CH2O2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_32507": {
+   "label": "glycinium",
+   "exact_synonyms": [
+    "glycinium"
+   ],
+   "related_synonyms": [
+    "H2gly(+)",
+    "NH3(+)-CH2-COOH",
+    "carboxymethanaminium",
+    "glycine cation",
+    "glycinium"
+   ],
+   "smiles": "[NH3+]CC(=O)O",
+   "inchikey": "DHMQDGOQFOQNFH-UHFFFAOYSA-O",
+   "formula": "C2H6NO2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_32508": {
+   "label": "glycinate",
+   "exact_synonyms": [
+    "glycinate"
+   ],
+   "related_synonyms": [
+    "H2N-CH2-COO(-)",
+    "aminoacetate",
+    "gly(-)",
+    "glycinate",
+    "glycine anion"
+   ],
+   "smiles": "NCC(=O)[O-]",
+   "inchikey": "DHMQDGOQFOQNFH-UHFFFAOYSA-M",
+   "formula": "C2H4NO2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_32816": {
+   "label": "pyruvic acid",
+   "exact_synonyms": [
+    "2-Oxopropanoic acid",
+    "2-oxopropanoic acid"
+   ],
+   "related_synonyms": [
+    "2-Oxopropanoic acid",
+    "2-Oxopropansaeure",
+    "2-Oxopropionsaeure",
+    "2-ketopropionic acid",
+    "2-oxopropanoic acid",
+    "Acetylformic acid",
+    "BTS",
+    "Brenztraubensaeure",
+    "CH3COCOOH",
+    "PYRUVIC ACID",
+    "Pyroracemic acid",
+    "Pyruvic acid",
+    "acetylformic acid",
+    "acide pyruvique",
+    "alpha-Oxopropionsaeure",
+    "alpha-ketopropionic acid",
+    "pyruvic acid"
+   ],
+   "smiles": "CC(=O)C(=O)O",
+   "inchikey": "LCTONWCANYUPML-UHFFFAOYSA-N",
+   "formula": "C3H4O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_33017": {
+   "label": "diphosphate(1-)",
+   "exact_synonyms": [
+    "trihydrogen diphosphate"
+   ],
+   "related_synonyms": [
+    "H3P2O7(-)",
+    "trihydrogen diphosphate"
+   ],
+   "smiles": "O=P([O-])(O)OP(=O)(O)O",
+   "inchikey": "XPPKVPWEQAFLFU-UHFFFAOYSA-M",
+   "formula": "H3O7P2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_33019": {
+   "label": "diphosphate(3-)",
+   "exact_synonyms": [
+    "hydrogen diphosphate"
+   ],
+   "related_synonyms": [
+    "HP2O7(3-)",
+    "diphosphate",
+    "hydrogen diphosphate"
+   ],
+   "smiles": "O=P([O-])([O-])OP(=O)([O-])O",
+   "inchikey": "XPPKVPWEQAFLFU-UHFFFAOYSA-K",
+   "formula": "HO7P2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_41609": {
+   "label": "carbonate",
+   "exact_synonyms": [
+    "trioxidocarbonate(2-)"
+   ],
+   "related_synonyms": [
+    "CARBONATE ION",
+    "CO3(2-)",
+    "Karbonat",
+    "[CO3](2-)",
+    "carbonate",
+    "trioxidocarbonate(2-)"
+   ],
+   "smiles": "O=C([O-])[O-]",
+   "inchikey": "BVKZGUZCCUSVTD-UHFFFAOYSA-L",
+   "formula": "CO3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_43474": {
+   "label": "hydrogenphosphate",
+   "exact_synonyms": [
+    "hydrogen(tetraoxidophosphate)(2-)",
+    "hydrogenphosphate",
+    "hydrogentetraoxophosphate(2-)",
+    "hydrogentetraoxophosphate(V)",
+    "hydroxidotrioxidophosphate(2-)"
+   ],
+   "related_synonyms": [
+    "HPO4(2-)",
+    "HYDROGENPHOSPHATE ION",
+    "INORGANIC PHOSPHATE GROUP",
+    "[P(OH)O3](2-)",
+    "[PO3(OH)](2-)",
+    "hydrogen phosphate",
+    "hydrogen(tetraoxidophosphate)(2-)",
+    "hydrogenphosphate",
+    "hydrogentetraoxophosphate(2-)",
+    "hydrogentetraoxophosphate(V)",
+    "hydroxidotrioxidophosphate(2-)",
+    "phosphate"
+   ],
+   "smiles": "O=P([O-])([O-])O",
+   "inchikey": "NBIIXXVUZAFLBC-UHFFFAOYSA-L",
+   "formula": "HO4P"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_45212": {
+   "label": "diphosphate(2-)",
+   "exact_synonyms": [
+    "dihydrogen diphosphate"
+   ],
+   "related_synonyms": [
+    "H2P2O7(2-)",
+    "PYROPHOSPHATE 2-",
+    "dihydrogen diphosphate"
+   ],
+   "smiles": "O=P([O-])(O)OP(=O)([O-])O",
+   "inchikey": "XPPKVPWEQAFLFU-UHFFFAOYSA-L",
+   "formula": "H2O7P2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_45696": {
+   "label": "hydrogensulfate",
+   "exact_synonyms": [
+    "hydrogen(tetraoxidosulfate)(1-)",
+    "hydrogensulfate(1-)",
+    "hydrogentetraoxosulfate(1-)",
+    "hydrogentetraoxosulfate(VI)",
+    "hydroxidotrioxidosulfate(1-)"
+   ],
+   "related_synonyms": [
+    "HSO4(-)",
+    "HYDROGEN SULFATE",
+    "[SO3(OH)](-)",
+    "hydrogen(tetraoxidosulfate)(1-)",
+    "hydrogensulfate",
+    "hydrogensulfate(1-)",
+    "hydrogentetraoxosulfate(1-)",
+    "hydrogentetraoxosulfate(VI)",
+    "hydroxidotrioxidosulfate(1-)"
+   ],
+   "smiles": "[H]OS(=O)(=O)[O-]",
+   "inchikey": "QAOWNCQODCNURD-UHFFFAOYSA-M",
+   "formula": "HO4S"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_50526": {
+   "label": "phenolate",
+   "exact_synonyms": [
+    "phenolate"
+   ],
+   "related_synonyms": [
+    "Phenol ion",
+    "Phenoxy ion",
+    "phenolate",
+    "phenoxide anion"
+   ],
+   "smiles": "[O-]c1ccccc1",
+   "inchikey": "ISWSIDIOOBJBQZ-UHFFFAOYSA-M",
+   "formula": "C6H5O"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_52092": {
+   "label": "ethoxide",
+   "exact_synonyms": [],
+   "related_synonyms": [
+    "ethoxy anion"
+   ],
+   "smiles": "CC[O-]",
+   "inchikey": "HHFAWKCIHAUFRX-UHFFFAOYSA-N",
+   "formula": "C2H5O"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_61302": {
+   "label": "cerebronic acid",
+   "exact_synonyms": [
+    "2-hydroxytetracosanoic acid"
+   ],
+   "related_synonyms": [
+    "2-Hydroxy-tetracosansaeure",
+    "2-hydroxylignoceric acid",
+    "2-hydroxytetracosanoic acid",
+    "2-hydroxytetraeicosanoic acid",
+    "2-hydroxytetraicosanoic acid",
+    "Cerebronsaeure",
+    "acide cerebronique"
+   ],
+   "smiles": "CCCCCCCCCCCCCCCCCCCCCCC(O)C(=O)O",
+   "inchikey": "MSUOLNSQHLHDAS-UHFFFAOYSA-N",
+   "formula": "C24H48O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_62070": {
+   "label": "nalidixic acid anion",
+   "exact_synonyms": [
+    "1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylate"
+   ],
+   "related_synonyms": [
+    "1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylate",
+    "nalidixate",
+    "nalidixate anion",
+    "nalidixate(1-)"
+   ],
+   "smiles": "CCn1cc(C(=O)[O-])c(=O)c2ccc(C)nc21",
+   "inchikey": "MHWLWQUZZRMNGJ-UHFFFAOYSA-M",
+   "formula": "C12H11N2O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_71010": {
+   "label": "tetradecasphinganine(1+)",
+   "exact_synonyms": [
+    "(2S,3R)-1,3-dihydroxytetradecan-2-aminium"
+   ],
+   "related_synonyms": [
+    "(2S,3R)-1,3-dihydroxytetradecan-2-aminium",
+    "tetradecadihydrosphingosine(1+)",
+    "tetradecasphinganine"
+   ],
+   "smiles": "CCCCCCCCCCC[C@@H](O)[C@@H]([NH3+])CO",
+   "inchikey": "JDTJDLPFECSKQJ-UONOGXRCSA-O",
+   "formula": "C14H32NO2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_71046": {
+   "label": "tetradecasphinganine",
+   "exact_synonyms": [],
+   "related_synonyms": [
+    "C14 dihydrosphingosine",
+    "C14 sphinganine",
+    "tetradecadihydrosphingosine"
+   ],
+   "smiles": "CCCCCCCCCCC[C@@H](O)[C@@H](N)CO",
+   "inchikey": "JDTJDLPFECSKQJ-UONOGXRCSA-N",
+   "formula": "C14H31NO2"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_76723": {
+   "label": "2-hydroxytetracosanoate",
+   "exact_synonyms": [
+    "2-hydroxytetracosanoate"
+   ],
+   "related_synonyms": [
+    "2-hydroxylignocerate",
+    "2-hydroxytetracosanoate",
+    "alpha-hydroxylignocerate",
+    "cerebronate"
+   ],
+   "smiles": "CCCCCCCCCCCCCCCCCCCCCCC(O)C(=O)[O-]",
+   "inchikey": "MSUOLNSQHLHDAS-UHFFFAOYSA-M",
+   "formula": "C24H47O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_78320": {
+   "label": "2-hydroxypropanoic acid",
+   "exact_synonyms": [
+    "2-hydroxypropanoic acid"
+   ],
+   "related_synonyms": [
+    "2-Hydroxypropanoic acid",
+    "2-Hydroxypropionic acid",
+    "2-hydroxypropanoic acid",
+    "Lactic acid"
+   ],
+   "smiles": "CC(O)C(=O)O",
+   "inchikey": "JVTAAEKCZFNVCJ-UHFFFAOYSA-N",
+   "formula": "C3H6O3"
+  },
+  "http://purl.obolibrary.org/obo/CHEBI_8908": {
+   "label": "rubrofusarin",
+   "exact_synonyms": [
+    "5,6-dihydroxy-8-methoxy-2-methyl-4H-benzo[g]chromen-4-one"
+   ],
+   "related_synonyms": [
+    "5,6-dihydroxy-8-methoxy-2-methyl-4H-benzo[g]chromen-4-one",
+    "NSC 258316"
+   ],
+   "smiles": "COc1cc(O)c2c(O)c3c(=O)cc(C)oc3cc2c1",
+   "inchikey": "FPNKCZKRICBAKG-UHFFFAOYSA-N",
+   "formula": "C15H12O5"
+  }
+ }
+}

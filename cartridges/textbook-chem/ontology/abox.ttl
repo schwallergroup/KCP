@@ -1,0 +1,57 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix tb:   <https://kcp.dev/textbook-chem#> .
+
+# Synthetic compounds (contamination control).
+tb:zorblidine a tb:Compound ;
+    rdfs:label "zorblidine" ;
+    tb:smiles "CC1=NC=C(C)N1" ;
+    tb:boilingPointC 187.4 .
+
+tb:quorlanol a tb:Solvent, tb:Compound ;
+    rdfs:label "quorlanol" ;
+    tb:smiles "OCC(F)(F)C(F)(F)F" ;
+    tb:boilingPointC 92.1 .
+
+tb:nexamide a tb:Reagent, tb:Compound ;
+    rdfs:label "nexamide" ;
+    tb:smiles "CC(=O)N(C)OS(=O)(=O)C" .
+
+tb:palladex a tb:Catalyst, tb:Compound ;
+    rdfs:label "palladex" .
+
+tb:helvene a tb:Compound ;
+    rdfs:label "helvene" ;
+    tb:smiles "C1=CC=C(C=C1)C#N" .
+
+tb:zorblidyl a tb:Fragment ;
+    rdfs:label "zorblidyl" .
+
+tb:fluoroalkyl a tb:Fragment ;
+    rdfs:label "fluoroalkyl" .
+
+tb:helvetic_rearrangement a tb:NamedReaction, tb:Reaction ;
+    rdfs:label "Helvetic rearrangement" .
+
+tb:quorlan_condensation a tb:NamedReaction, tb:Reaction ;
+    rdfs:label "Quorlan condensation" .
+
+tb:nexamide_activation a tb:Reaction ;
+    rdfs:label "nexamide activation" .
+
+tb:aqueous_quench a tb:WorkupStep ;
+    rdfs:label "aqueous quench" .
+
+tb:silica_pad a tb:WorkupStep ;
+    rdfs:label "silica pad filtration" .
+
+# Relations
+tb:zorblidine tb:hasFragment tb:zorblidyl .
+tb:quorlanol tb:hasFragment tb:fluoroalkyl .
+tb:zorblidine tb:usedIn tb:helvetic_rearrangement .
+tb:nexamide tb:usedIn tb:helvetic_rearrangement .
+tb:helvetic_rearrangement tb:yields tb:helvene .
+tb:quorlanol tb:usedIn tb:quorlan_condensation .
+tb:nexamide tb:usedIn tb:nexamide_activation .
+tb:palladex tb:usedIn tb:quorlan_condensation .

@@ -1,0 +1,12 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/> .
+
+chebi:ChemicalEntityLabelShape a sh:NodeShape ;
+    sh:targetClass chebi:CHEBI_24431 ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:datatype <http://www.w3.org/2001/XMLSchema#string> ;
+        sh:message "Every chemical entity must have an rdfs:label." ;
+    ] .

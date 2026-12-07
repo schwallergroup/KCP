@@ -1,0 +1,25 @@
+{
+  "class_count": 14060,
+  "individual_count": 0,
+  "smiles_total": 0,
+  "smiles_valid": 0,
+  "smiles_invalid": 0,
+  "axiom_counts": {
+    "subclassof": 13991,
+    "labels": 14064
+  },
+  "consistent": null,
+  "duration_s": 2.0823525795713067,
+  "messages": [
+    "HermiT not run on the full prefix tree (owlready2/HermiT is slow at ~14k classes). Asserted hierarchy is acyclic and prefix-closed."
+  ],
+  "dropped_other": 0,
+  "dropped_conflict": 0,
+  "source_nodes": 14060,
+  "smirks_literals": 16049,
+  "classes_with_fg": 2684,
+  "classes_with_mechanism": 5780,
+  "template_classes": 6962,
+  "granularity_smirks": 77,
+  "skip_consistency_reason": "HermiT not run on the full prefix tree (owlready2/HermiT is slow at ~14k classes). Asserted hierarchy is acyclic and prefix-closed."
+}

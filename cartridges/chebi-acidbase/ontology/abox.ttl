@@ -1,0 +1,323 @@
+@prefix chemrof: <https://w3id.org/chemrof/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+obo:CHEBI_100147 rdfs:label "nalidixic acid" ;
+    obo:RO_0018034 obo:CHEBI_62070 ;
+    oboInOwl:hasExactSynonym "1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylic acid" ;
+    chemrof:smiles_string "CCn1cc(C(=O)O)c(=O)c2ccc(C)nc21" .
+
+obo:CHEBI_100241 rdfs:label "ciprofloxacin" ;
+    obo:RO_0018033 obo:CHEBI_192486 ;
+    oboInOwl:hasExactSynonym "1-cyclopropyl-6-fluoro-4-oxo-7-(piperazin-1-yl)-1,4-dihydroquinoline-3-carboxylic acid" ;
+    chemrof:smiles_string "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O" .
+
+obo:CHEBI_133089 rdfs:label "o-cresol hydrogen sulfate" ;
+    obo:RO_0018034 obo:CHEBI_133090 ;
+    oboInOwl:hasExactSynonym "2-methylphenyl hydrogen sulfate" ;
+    chemrof:smiles_string "Cc1ccccc1OS(=O)(=O)O" .
+
+obo:CHEBI_133090 rdfs:label "o-cresol sulfate" ;
+    obo:RO_0018033 obo:CHEBI_133089 ;
+    oboInOwl:hasExactSynonym "2-methylphenyl sulfate" ;
+    chemrof:smiles_string "Cc1ccccc1OS(=O)(=O)[O-]" .
+
+obo:CHEBI_145227 rdfs:label "tauroursocholic acid" ;
+    obo:RO_0018034 obo:CHEBI_146213 ;
+    oboInOwl:hasExactSynonym "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethanesulfonic acid" ;
+    chemrof:smiles_string "[H][C@@]12C[C@H](O)CC[C@]1(C)[C@@]1([H])C[C@H](O)[C@@]3(C)[C@@]([H])(CC[C@]3([H])[C@H](C)CCC(=O)NCCS(=O)(=O)O)[C@]1([H])[C@@H](O)C2" .
+
+obo:CHEBI_145894 rdfs:label "rubrofusarin(1-)" ;
+    obo:RO_0018033 obo:CHEBI_8908 ;
+    oboInOwl:hasExactSynonym "6-hydroxy-8-methoxy-2-methyl-4-oxo-4H-benzo[g]chromen-5-olate" ;
+    chemrof:smiles_string "COc1cc(O)c2c([O-])c3c(=O)cc(C)oc3cc2c1" .
+
+obo:CHEBI_146213 rdfs:label "tauroursocholate" ;
+    obo:RO_0018033 obo:CHEBI_145227 ;
+    oboInOwl:hasExactSynonym "2-[(3alpha,7beta,12alpha-trihydroxy-24-oxo-5beta-cholan-24-yl)amino]ethanesulfonate" ;
+    chemrof:smiles_string "[H][C@@]12C[C@H](O)CC[C@]1(C)[C@@]1([H])C[C@H](O)[C@@]3(C)[C@@]([H])(CC[C@]3([H])[C@H](C)CCC(=O)NCCS(=O)(=O)[O-])[C@]1([H])[C@@H](O)C2" .
+
+obo:CHEBI_15361 rdfs:label "pyruvate" ;
+    obo:RO_0018033 obo:CHEBI_32816 ;
+    oboInOwl:hasExactSynonym "2-oxopropanoate" ;
+    chemrof:smiles_string "CC(=O)C(=O)[O-]" .
+
+obo:CHEBI_15366 rdfs:label "acetic acid" ;
+    obo:RO_0018034 obo:CHEBI_30089 ;
+    oboInOwl:hasExactSynonym "acetic acid" ;
+    chemrof:smiles_string "CC(=O)O" .
+
+obo:CHEBI_15740 rdfs:label "formate" ;
+    obo:RO_0018033 obo:CHEBI_30751 ;
+    oboInOwl:hasExactSynonym "formate" ;
+    chemrof:smiles_string "[H]C(=O)[O-]" .
+
+obo:CHEBI_15882 rdfs:label "phenol" ;
+    obo:RO_0018034 obo:CHEBI_50526 ;
+    oboInOwl:hasExactSynonym "phenol" ;
+    chemrof:smiles_string "Oc1ccccc1" .
+
+obo:CHEBI_16150 rdfs:label "benzoate" ;
+    obo:RO_0018033 obo:CHEBI_30746 ;
+    oboInOwl:hasExactSynonym "benzoate" ;
+    chemrof:smiles_string "O=C([O-])c1ccccc1" .
+
+obo:CHEBI_16189 rdfs:label "sulfate" ;
+    obo:RO_0018033 obo:CHEBI_45696 ;
+    oboInOwl:hasExactSynonym "sulfate",
+        "tetraoxidosulfate(2-)",
+        "tetraoxosulfate(2-)",
+        "tetraoxosulfate(VI)" ;
+    chemrof:smiles_string "O=S(=O)([O-])[O-]" .
+
+obo:CHEBI_16234 rdfs:label "hydroxide" ;
+    obo:RO_0018033 obo:CHEBI_15377 ;
+    oboInOwl:hasExactSynonym "hydridooxygenate(1-)",
+        "hydroxide",
+        "oxidanide" ;
+    chemrof:smiles_string "[H][O-]" .
+
+obo:CHEBI_16236 rdfs:label "ethanol" ;
+    obo:RO_0018034 obo:CHEBI_52092 ;
+    oboInOwl:hasExactSynonym "ethanol" ;
+    chemrof:smiles_string "CCO" .
+
+obo:CHEBI_18361 rdfs:label "diphosphate(4-)" ;
+    obo:RO_0018033 obo:CHEBI_33019 ;
+    oboInOwl:hasExactSynonym "diphosphate",
+        "mu-oxido-bis(trioxidophosphate)(4-)",
+        "mu-oxo-hexaoxodiphosphate" ;
+    chemrof:smiles_string "O=P([O-])([O-])OP(=O)([O-])[O-]" .
+
+obo:CHEBI_18367 rdfs:label "phosphate(3-)" ;
+    obo:RO_0018033 obo:CHEBI_43474 ;
+    oboInOwl:hasExactSynonym "phosphate",
+        "tetraoxidophosphate(3-)",
+        "tetraoxophosphate(3-)",
+        "tetraoxophosphate(V)" ;
+    chemrof:smiles_string "O=P([O-])([O-])[O-]" .
+
+obo:CHEBI_192486 rdfs:label "ciprofloxacin(1+)" ;
+    obo:RO_0018034 obo:CHEBI_100241 ;
+    oboInOwl:hasExactSynonym "4-(3-carboxy-1-cyclopropyl-6-fluoro-4-oxo-1,4-dihydroquinolin-7-yl)piperazin-1-ium" ;
+    chemrof:smiles_string "O=C(O)c1cn(C2CC2)c2cc(N3CC[NH2+]CC3)c(F)cc2c1=O" .
+
+obo:CHEBI_26836 rdfs:label "sulfuric acid" ;
+    obo:RO_0018034 obo:CHEBI_45696 ;
+    oboInOwl:hasExactSynonym "dihydrogen tetraoxosulfate",
+        "dihydroxidodioxidosulfur",
+        "hydrogen tetraoxosulfate(2-)",
+        "hydrogen tetraoxosulfate(VI)",
+        "sulfuric acid",
+        "tetraoxosulfuric acid" ;
+    chemrof:smiles_string "[H]OS(=O)(=O)O[H]" .
+
+obo:CHEBI_28358 rdfs:label "rac-lactic acid" ;
+    obo:RO_0018034 obo:CHEBI_24996 ;
+    oboInOwl:hasExactSynonym "rac-2-hydroxypropanoic acid" .
+
+obo:CHEBI_28938 rdfs:label "ammonium" ;
+    obo:RO_0018034 obo:CHEBI_16134 ;
+    oboInOwl:hasExactSynonym "ammonium",
+        "azanium" ;
+    chemrof:smiles_string "[H][N+]([H])([H])[H]" .
+
+obo:CHEBI_28976 rdfs:label "carbonic acid" ;
+    obo:RO_0018034 obo:CHEBI_17544 ;
+    oboInOwl:hasExactSynonym "carbonic acid",
+        "dihydroxidooxidocarbon" ;
+    chemrof:smiles_string "O=C(O)O" .
+
+obo:CHEBI_29340 rdfs:label "hydridonitrate(2-)" ;
+    obo:RO_0018033 obo:CHEBI_29337 ;
+    oboInOwl:hasExactSynonym "azanediide",
+        "hydridonitrate(2-)" ;
+    chemrof:smiles_string "[H][N-2]" .
+
+obo:CHEBI_29412 rdfs:label "oxonium" ;
+    obo:RO_0018034 obo:CHEBI_15377 ;
+    oboInOwl:hasExactSynonym "aquahydrogen(1+)",
+        "oxidanium",
+        "oxonium",
+        "trihydridooxygen(1+)" ;
+    chemrof:smiles_string "[H][O+]([H])[H]" .
+
+obo:CHEBI_29888 rdfs:label "diphosphoric acid" ;
+    obo:RO_0018034 obo:CHEBI_33017 ;
+    oboInOwl:hasExactSynonym "1,5-dihydrido-2,4-dihydroxido-2,4-dioxido-1,3,5-trioxy-2,4-diphosphy-[5]catena",
+        "diphosphoric acid",
+        "mu-oxido-bis(dihydroxidooxidophosphorus)" ;
+    chemrof:smiles_string "O=P(O)(O)OP(=O)(O)O" .
+
+obo:CHEBI_30089 rdfs:label "acetate" ;
+    obo:RO_0018033 obo:CHEBI_15366 ;
+    oboInOwl:hasExactSynonym "acetate" ;
+    chemrof:smiles_string "CC(=O)[O-]" .
+
+obo:CHEBI_30746 rdfs:label "benzoic acid" ;
+    obo:RO_0018034 obo:CHEBI_16150 ;
+    oboInOwl:hasExactSynonym "benzoic acid" ;
+    chemrof:smiles_string "O=C(O)c1ccccc1" .
+
+obo:CHEBI_30751 rdfs:label "formic acid" ;
+    obo:RO_0018034 obo:CHEBI_15740 ;
+    oboInOwl:hasExactSynonym "formic acid" ;
+    chemrof:smiles_string "[H]C(=O)O" .
+
+obo:CHEBI_32507 rdfs:label "glycinium" ;
+    obo:RO_0018034 obo:CHEBI_15428 ;
+    oboInOwl:hasExactSynonym "glycinium" ;
+    chemrof:smiles_string "[NH3+]CC(=O)O" .
+
+obo:CHEBI_32508 rdfs:label "glycinate" ;
+    obo:RO_0018033 obo:CHEBI_15428 ;
+    oboInOwl:hasExactSynonym "glycinate" ;
+    chemrof:smiles_string "NCC(=O)[O-]" .
+
+obo:CHEBI_32816 rdfs:label "pyruvic acid" ;
+    obo:RO_0018034 obo:CHEBI_15361 ;
+    oboInOwl:hasExactSynonym "2-oxopropanoic acid" ;
+    chemrof:smiles_string "CC(=O)C(=O)O" .
+
+obo:CHEBI_39745 rdfs:label "dihydrogenphosphate" ;
+    obo:RO_0018034 obo:CHEBI_43474 ;
+    oboInOwl:hasExactSynonym "dihydrogen(tetraoxidophosphate)(1-)",
+        "dihydrogenphosphate",
+        "dihydrogentetraoxophosphate(1-)",
+        "dihydrogentetraoxophosphate(V)",
+        "dihydroxidodioxidophosphate(1-)" ;
+    chemrof:smiles_string "[H]OP(=O)([O-])O[H]" .
+
+obo:CHEBI_41609 rdfs:label "carbonate" ;
+    obo:RO_0018033 obo:CHEBI_17544 ;
+    oboInOwl:hasExactSynonym "trioxidocarbonate(2-)" ;
+    chemrof:smiles_string "O=C([O-])[O-]" .
+
+obo:CHEBI_50526 rdfs:label "phenolate" ;
+    obo:RO_0018033 obo:CHEBI_15882 ;
+    oboInOwl:hasExactSynonym "phenolate" ;
+    chemrof:smiles_string "[O-]c1ccccc1" .
+
+obo:CHEBI_52092 rdfs:label "ethoxide" ;
+    obo:RO_0018033 obo:CHEBI_16236 ;
+    chemrof:smiles_string "CC[O-]" .
+
+obo:CHEBI_61302 rdfs:label "cerebronic acid" ;
+    obo:RO_0018034 obo:CHEBI_76723 ;
+    oboInOwl:hasExactSynonym "2-hydroxytetracosanoic acid" ;
+    chemrof:smiles_string "CCCCCCCCCCCCCCCCCCCCCCC(O)C(=O)O" .
+
+obo:CHEBI_62070 rdfs:label "nalidixic acid anion" ;
+    obo:RO_0018033 obo:CHEBI_100147 ;
+    oboInOwl:hasExactSynonym "1-ethyl-7-methyl-4-oxo-1,4-dihydro-1,8-naphthyridine-3-carboxylate" ;
+    chemrof:smiles_string "CCn1cc(C(=O)[O-])c(=O)c2ccc(C)nc21" .
+
+obo:CHEBI_71010 rdfs:label "tetradecasphinganine(1+)" ;
+    obo:RO_0018034 obo:CHEBI_71046 ;
+    oboInOwl:hasExactSynonym "(2S,3R)-1,3-dihydroxytetradecan-2-aminium" ;
+    chemrof:smiles_string "CCCCCCCCCCC[C@@H](O)[C@@H]([NH3+])CO" .
+
+obo:CHEBI_71046 rdfs:label "tetradecasphinganine" ;
+    obo:RO_0018033 obo:CHEBI_71010 ;
+    chemrof:smiles_string "CCCCCCCCCCC[C@@H](O)[C@@H](N)CO" .
+
+obo:CHEBI_76723 rdfs:label "2-hydroxytetracosanoate" ;
+    obo:RO_0018033 obo:CHEBI_61302 ;
+    oboInOwl:hasExactSynonym "2-hydroxytetracosanoate" ;
+    chemrof:smiles_string "CCCCCCCCCCCCCCCCCCCCCCC(O)C(=O)[O-]" .
+
+obo:CHEBI_78320 rdfs:label "2-hydroxypropanoic acid" ;
+    obo:RO_0018034 obo:CHEBI_24996 ;
+    oboInOwl:hasExactSynonym "2-hydroxypropanoic acid" ;
+    chemrof:smiles_string "CC(O)C(=O)O" .
+
+obo:CHEBI_8908 rdfs:label "rubrofusarin" ;
+    obo:RO_0018034 obo:CHEBI_145894 ;
+    oboInOwl:hasExactSynonym "5,6-dihydroxy-8-methoxy-2-methyl-4H-benzo[g]chromen-4-one" ;
+    chemrof:smiles_string "COc1cc(O)c2c(O)c3c(=O)cc(C)oc3cc2c1" .
+
+obo:CHEBI_15377 rdfs:label "water" ;
+    obo:RO_0018033 obo:CHEBI_29412 ;
+    obo:RO_0018034 obo:CHEBI_16234 ;
+    oboInOwl:hasExactSynonym "oxidane",
+        "water" ;
+    chemrof:smiles_string "[H]O[H]" .
+
+obo:CHEBI_15428 rdfs:label "glycine" ;
+    obo:RO_0018033 obo:CHEBI_32507 ;
+    obo:RO_0018034 obo:CHEBI_32508 ;
+    oboInOwl:hasExactSynonym "aminoacetic acid",
+        "glycine" ;
+    chemrof:smiles_string "NCC(=O)O" .
+
+obo:CHEBI_16134 rdfs:label "ammonia" ;
+    obo:RO_0018033 obo:CHEBI_28938 ;
+    obo:RO_0018034 obo:CHEBI_29337 ;
+    oboInOwl:hasExactSynonym "ammonia",
+        "azane" ;
+    chemrof:smiles_string "[H]N([H])[H]" .
+
+obo:CHEBI_17544 rdfs:label "hydrogencarbonate" ;
+    obo:RO_0018033 obo:CHEBI_28976 ;
+    obo:RO_0018034 obo:CHEBI_41609 ;
+    oboInOwl:hasExactSynonym "hydrogen(trioxidocarbonate)(1-)",
+        "hydrogencarbonate",
+        "hydrogencarbonate(1-)",
+        "hydrogentrioxocarbonate(1-)",
+        "hydrogentrioxocarbonate(IV)",
+        "hydroxidodioxidocarbonate(1-)" ;
+    chemrof:smiles_string "O=C([O-])O" .
+
+obo:CHEBI_24996 rdfs:label "lactate" ;
+    obo:RO_0018033 obo:CHEBI_28358,
+        obo:CHEBI_78320 ;
+    oboInOwl:hasExactSynonym "2-hydroxypropanoate" ;
+    chemrof:smiles_string "CC(O)C(=O)[O-]" .
+
+obo:CHEBI_29337 rdfs:label "azanide" ;
+    obo:RO_0018033 obo:CHEBI_16134 ;
+    obo:RO_0018034 obo:CHEBI_29340 ;
+    oboInOwl:hasExactSynonym "amide",
+        "azanide",
+        "dihydridonitrate(1-)" ;
+    chemrof:smiles_string "[H][N-][H]" .
+
+obo:CHEBI_33017 rdfs:label "diphosphate(1-)" ;
+    obo:RO_0018033 obo:CHEBI_29888 ;
+    obo:RO_0018034 obo:CHEBI_45212 ;
+    oboInOwl:hasExactSynonym "trihydrogen diphosphate" ;
+    chemrof:smiles_string "O=P([O-])(O)OP(=O)(O)O" .
+
+obo:CHEBI_33019 rdfs:label "diphosphate(3-)" ;
+    obo:RO_0018033 obo:CHEBI_45212 ;
+    obo:RO_0018034 obo:CHEBI_18361 ;
+    oboInOwl:hasExactSynonym "hydrogen diphosphate" ;
+    chemrof:smiles_string "O=P([O-])([O-])OP(=O)([O-])O" .
+
+obo:CHEBI_43474 rdfs:label "hydrogenphosphate" ;
+    obo:RO_0018033 obo:CHEBI_39745 ;
+    obo:RO_0018034 obo:CHEBI_18367 ;
+    oboInOwl:hasExactSynonym "hydrogen(tetraoxidophosphate)(2-)",
+        "hydrogenphosphate",
+        "hydrogentetraoxophosphate(2-)",
+        "hydrogentetraoxophosphate(V)",
+        "hydroxidotrioxidophosphate(2-)" ;
+    chemrof:smiles_string "O=P([O-])([O-])O" .
+
+obo:CHEBI_45212 rdfs:label "diphosphate(2-)" ;
+    obo:RO_0018033 obo:CHEBI_33017 ;
+    obo:RO_0018034 obo:CHEBI_33019 ;
+    oboInOwl:hasExactSynonym "dihydrogen diphosphate" ;
+    chemrof:smiles_string "O=P([O-])(O)OP(=O)([O-])O" .
+
+obo:CHEBI_45696 rdfs:label "hydrogensulfate" ;
+    obo:RO_0018033 obo:CHEBI_26836 ;
+    obo:RO_0018034 obo:CHEBI_16189 ;
+    oboInOwl:hasExactSynonym "hydrogen(tetraoxidosulfate)(1-)",
+        "hydrogensulfate(1-)",
+        "hydrogentetraoxosulfate(1-)",
+        "hydrogentetraoxosulfate(VI)",
+        "hydroxidotrioxidosulfate(1-)" ;
+    chemrof:smiles_string "[H]OS(=O)(=O)[O-]" .
+

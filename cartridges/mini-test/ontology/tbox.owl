@@ -1,0 +1,74 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix mini: <https://kcp.dev/mini-test#> .
+
+<https://kcp.dev/mini-test> a owl:Ontology ;
+    rdfs:label "Mini Test Ontology" ;
+    owl:versionInfo "0.1.0" .
+
+# --- Classes (10) ---
+mini:ChemicalEntity a owl:Class ;
+    rdfs:label "chemical entity" .
+
+mini:Molecule a owl:Class ;
+    rdfs:subClassOf mini:ChemicalEntity ;
+    rdfs:label "molecule" .
+
+mini:Solvent a owl:Class ;
+    rdfs:subClassOf mini:Molecule ;
+    rdfs:label "solvent" .
+
+mini:Acid a owl:Class ;
+    rdfs:subClassOf mini:ChemicalEntity ;
+    rdfs:label "acid" ;
+    owl:disjointWith mini:Base .
+
+mini:Base a owl:Class ;
+    rdfs:subClassOf mini:ChemicalEntity ;
+    rdfs:label "base" .
+
+mini:Reagent a owl:Class ;
+    rdfs:subClassOf mini:ChemicalEntity ;
+    rdfs:label "reagent" .
+
+mini:Catalyst a owl:Class ;
+    rdfs:subClassOf mini:ChemicalEntity ;
+    rdfs:label "catalyst" .
+
+mini:FunctionalGroup a owl:Class ;
+    rdfs:label "functional group" .
+
+mini:Reaction a owl:Class ;
+    rdfs:label "reaction" .
+
+mini:Role a owl:Class ;
+    rdfs:label "role" .
+
+# --- Object properties ---
+mini:hasRole a owl:ObjectProperty ;
+    rdfs:domain mini:ChemicalEntity ;
+    rdfs:range mini:Role ;
+    rdfs:label "has role" .
+
+mini:participatesIn a owl:ObjectProperty ;
+    rdfs:domain mini:ChemicalEntity ;
+    rdfs:range mini:Reaction ;
+    rdfs:label "participates in" .
+
+mini:hasFunctionalGroup a owl:ObjectProperty ;
+    rdfs:domain mini:Molecule ;
+    rdfs:range mini:FunctionalGroup ;
+    rdfs:label "has functional group" .
+
+# --- Data properties ---
+mini:smiles a owl:DatatypeProperty ;
+    rdfs:domain mini:ChemicalEntity ;
+    rdfs:range xsd:string ;
+    rdfs:label "SMILES" .
+
+mini:molarMass a owl:DatatypeProperty ;
+    rdfs:domain mini:ChemicalEntity ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "molar mass" .

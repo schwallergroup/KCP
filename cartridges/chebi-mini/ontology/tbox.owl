@@ -1,0 +1,82 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix chebi: <http://purl.obolibrary.org/obo/> .
+@prefix mini: <https://kcp.dev/chebi-mini#> .
+
+<https://kcp.dev/chebi-mini> a owl:Ontology ;
+    rdfs:label "ChEBI Mini Ontology" ;
+    owl:versionInfo "0.1.0" .
+
+# Richer hierarchy (reasoning contrast vs textbook-chem).
+chebi:CHEBI_24431 a owl:Class ;
+    rdfs:label "chemical entity" .
+
+chebi:CHEBI_23367 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_24431 ;
+    rdfs:label "molecular entity" .
+
+chebi:CHEBI_50860 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_23367 ;
+    rdfs:label "organic molecular entity" .
+
+chebi:CHEBI_33579 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_50860 ;
+    rdfs:label "organic molecule" .
+
+chebi:CHEBI_33575 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_33579 ;
+    rdfs:label "carboxylic acid" .
+
+chebi:CHEBI_33822 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_33579 ;
+    rdfs:label "organic hydroxy compound" .
+
+chebi:CHEBI_33232 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_24431 ;
+    rdfs:label "application" .
+
+chebi:CHEBI_24432 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_33232 ;
+    rdfs:label "biological role" .
+
+chebi:CHEBI_52217 a owl:Class ;
+    rdfs:subClassOf chebi:CHEBI_24432 ;
+    rdfs:label "pharmaceutical" .
+
+# Local utility classes
+mini:Role a owl:Class ;
+    rdfs:label "role" .
+
+mini:SolventRole a owl:Class ;
+    rdfs:subClassOf mini:Role ;
+    rdfs:label "solvent role" .
+
+mini:hasRole a owl:ObjectProperty ;
+    rdfs:domain chebi:CHEBI_24431 ;
+    rdfs:range mini:Role ;
+    rdfs:label "has role" .
+
+mini:hasPart a owl:ObjectProperty ;
+    rdfs:domain chebi:CHEBI_23367 ;
+    rdfs:range chebi:CHEBI_23367 ;
+    rdfs:label "has part" .
+
+mini:conjugateAcidOf a owl:ObjectProperty ;
+    rdfs:domain chebi:CHEBI_23367 ;
+    rdfs:range chebi:CHEBI_23367 ;
+    rdfs:label "conjugate acid of" .
+
+mini:smiles a owl:DatatypeProperty ;
+    rdfs:domain chebi:CHEBI_24431 ;
+    rdfs:range xsd:string ;
+    rdfs:label "SMILES" .
+
+mini:chebiId a owl:DatatypeProperty ;
+    rdfs:domain chebi:CHEBI_24431 ;
+    rdfs:range xsd:string ;
+    rdfs:label "ChEBI id" .
+
+# CarboxylicAcid ⊑ OrganicMolecule ⊑ OrganicMolecularEntity ⊑ MolecularEntity ⊑ ChemicalEntity
+# so subsumption(carboxylic acid, chemical entity) requires the reasoner.

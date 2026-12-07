@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-java@v4  # HermiT (OWL reasoner) needs a JRE
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Install
+        run: |
+          python -m pip install -U pip
+          pip install -e ".[bench,dev]"
+      - name: Lint
+        run: |
+          ruff check src tests
+          ruff format --check src tests
+      - name: Test
+        run: pytest
+      - name: Reproduce paper numbers from shipped raw outputs
+        run: |
+          cp results/per_item.csv results/accuracy.csv results/frontier_per_item.csv "$RUNNER_TEMP"/
+          kcp-bench grade
+          for f in per_item accuracy frontier_per_item; do cmp results/$f.csv "$RUNNER_TEMP"/$f.csv; done
+          kcp-bench figures --out "$RUNNER_TEMP"/figures

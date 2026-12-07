@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kcp"
+version = "0.1.0"
+description = "Knowledge Cartridge Protocol: ontology-backed knowledge cartridges served to LLM agents over MCP"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0",
+    "owlready2>=0.45",
+    "pydantic>=2.0",
+    "pyoxigraph>=0.4",
+    "pyshacl>=0.25",
+    "rdflib>=7.0",
+    "rdkit>=2023.9.1",
+]
+
+[project.optional-dependencies]
+# Running and analysing the paper benchmark.
+bench = [
+    "matplotlib>=3.8",
+    "openai>=1.40",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+kcp = "kcp.server:main"
+kcp-bench = "kcp.bench.cli:main"
+kcp-builder = "kcp.builder:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "live: calls an external model API (opt-in: pytest -m live)",
+    "slow: loads the full rxclass-core cartridge",
+    "data: needs the source data under data/ (scripts/fetch_data.sh)",
+]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "C4", "SIM"]
+ignore = ["E501", "SIM108"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011"]

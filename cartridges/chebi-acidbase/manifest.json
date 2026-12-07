@@ -1,0 +1,105 @@
+{
+  "id": "chebi-acidbase",
+  "version": "0.2.0",
+  "domain": "biomedical",
+  "name": "chebi-acidbase (IUPAC + SMILES conjugates)",
+  "description": "Acid-base conjugate cartridge from chebi.owl for the crossmodal sample: preferred labels, IUPAC exact synonyms, SMILES, and flattened RO_0018033/34 triples.",
+  "namespaces": {
+    "chebi": "http://purl.obolibrary.org/obo/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "oboInOwl": "http://www.geneontology.org/formats/oboInOwl#",
+    "chemrof": "https://w3id.org/chemrof/",
+    "kcp": "https://kcp.dev/schema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#"
+  },
+  "vocabulary": {
+    "class_count": 53,
+    "key_classes": [
+      "CHEBI_15366",
+      "CHEBI_30089",
+      "CHEBI_16134",
+      "CHEBI_15377",
+      "CHEBI_100147",
+      "CHEBI_100241",
+      "CHEBI_133089",
+      "CHEBI_133090"
+    ],
+    "object_properties": [
+      {
+        "iri": "http://purl.obolibrary.org/obo/RO_0018034"
+      },
+      {
+        "iri": "http://purl.obolibrary.org/obo/RO_0018033"
+      }
+    ],
+    "data_properties": [
+      {
+        "iri": "https://w3id.org/chemrof/smiles_string",
+        "datatype": "xsd:string"
+      },
+      {
+        "iri": "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym",
+        "datatype": "xsd:string"
+      }
+    ]
+  },
+  "reasoning": {
+    "owl_profile": "EL",
+    "reasoners": [
+      "HermiT"
+    ],
+    "capabilities": [
+      "consistency",
+      "subsumption"
+    ],
+    "materialize_on_load": false
+  },
+  "representations": [
+    {
+      "name": "SMILES",
+      "validator": "rdkit.canonicalize",
+      "property": "https://w3id.org/chemrof/smiles_string"
+    },
+    {
+      "name": "IUPAC_NAME",
+      "validator": "identity",
+      "property": "http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"
+    }
+  ],
+  "retrieval": {
+    "vector_index": true,
+    "embedding_model": null,
+    "indexed_fields": [
+      "rdfs:label",
+      "oboInOwl:hasExactSynonym",
+      "chemrof:smiles_string"
+    ]
+  },
+  "knowledge_building_contract": {
+    "writable": true,
+    "target_graph_pattern": "kcp:authored/{session_id}",
+    "allowed_predicates": [
+      "kcp:hasNote",
+      "kcp:relatedTo",
+      "rdf:type",
+      "rdfs:label"
+    ],
+    "forbidden": [
+      "rdfs:subClassOf",
+      "owl:equivalentClass"
+    ],
+    "validation_pipeline": [
+      "shacl",
+      "owl_consistency"
+    ],
+    "provenance_required": true,
+    "min_confidence_to_query": 0.0
+  },
+  "summary_ref": "summary.md",
+  "provenance": {
+    "source": "data/chebi.owl",
+    "license": "CC-BY-4.0",
+    "built_by": "scripts/rebuild_chebi_acidbase_cartridge.py"
+  }
+}

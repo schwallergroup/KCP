@@ -1,0 +1,12 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tb:   <https://kcp.dev/textbook-chem#> .
+
+tb:CompoundLabelShape a sh:NodeShape ;
+    sh:targetClass tb:Compound ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:datatype <http://www.w3.org/2001/XMLSchema#string> ;
+        sh:message "Every Compound must have an rdfs:label." ;
+    ] .

@@ -1,0 +1,15 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<https://kcp.dev/builder-fixture#Root> a owl:Class ; rdfs:label "root" .
+<https://kcp.dev/builder-fixture#Acid> a owl:Class ; rdfs:subClassOf <https://kcp.dev/builder-fixture#Root> ; rdfs:label "acid" .
+<https://kcp.dev/builder-fixture#Alcohol> a owl:Class ; rdfs:subClassOf <https://kcp.dev/builder-fixture#Root> ; rdfs:label "alcohol" .
+<https://kcp.dev/builder-fixture#Unrelated> a owl:Class ; rdfs:label "unrelated" .
+
+<https://kcp.dev/builder-fixture#acetic> a owl:Class ; rdfs:subClassOf <https://kcp.dev/builder-fixture#Acid> ; rdfs:label "acetic acid" .
+<https://kcp.dev/builder-fixture#acetic> rdfs:comment "test" .
+<https://kcp.dev/builder-fixture#mol1> a <https://kcp.dev/builder-fixture#acetic> ; rdfs:label "acetic acid mol" .
+<https://kcp.dev/builder-fixture#mol1> <https://kcp.dev/builder-fixture#smiles> "CC(=O)O" .
+<https://kcp.dev/builder-fixture#mol2> a <https://kcp.dev/builder-fixture#acetic> ; rdfs:label "bad smiles mol" .
+<https://kcp.dev/builder-fixture#mol2> <https://kcp.dev/builder-fixture#smiles> "NOT_A_SMILES((((" .

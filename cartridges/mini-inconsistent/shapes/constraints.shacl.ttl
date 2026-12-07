@@ -1,0 +1,10 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix mini: <https://kcp.dev/mini-inconsistent#> .
+
+mini:LabeledShape a sh:NodeShape ;
+    sh:targetClass mini:Acid ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+    ] .

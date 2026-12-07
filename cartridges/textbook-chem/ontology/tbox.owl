@@ -1,0 +1,63 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix tb:   <https://kcp.dev/textbook-chem#> .
+
+<https://kcp.dev/textbook-chem> a owl:Ontology ;
+    rdfs:label "Textbook Chem Ontology" ;
+    owl:versionInfo "0.1.0" .
+
+# Shallow hierarchy on purpose (weak axiomatization).
+tb:Compound a owl:Class ;
+    rdfs:label "compound" .
+
+tb:Solvent a owl:Class ;
+    rdfs:subClassOf tb:Compound ;
+    rdfs:label "solvent" .
+
+tb:Reagent a owl:Class ;
+    rdfs:subClassOf tb:Compound ;
+    rdfs:label "reagent" .
+
+tb:Catalyst a owl:Class ;
+    rdfs:subClassOf tb:Compound ;
+    rdfs:label "catalyst" .
+
+tb:Fragment a owl:Class ;
+    rdfs:label "fragment" .
+
+tb:Reaction a owl:Class ;
+    rdfs:label "reaction" .
+
+tb:NamedReaction a owl:Class ;
+    rdfs:subClassOf tb:Reaction ;
+    rdfs:label "named reaction" .
+
+tb:WorkupStep a owl:Class ;
+    rdfs:label "workup step" .
+
+tb:usedIn a owl:ObjectProperty ;
+    rdfs:domain tb:Compound ;
+    rdfs:range tb:Reaction ;
+    rdfs:label "used in" .
+
+tb:yields a owl:ObjectProperty ;
+    rdfs:domain tb:Reaction ;
+    rdfs:range tb:Compound ;
+    rdfs:label "yields" .
+
+tb:hasFragment a owl:ObjectProperty ;
+    rdfs:domain tb:Compound ;
+    rdfs:range tb:Fragment ;
+    rdfs:label "has fragment" .
+
+tb:smiles a owl:DatatypeProperty ;
+    rdfs:domain tb:Compound ;
+    rdfs:range xsd:string ;
+    rdfs:label "SMILES" .
+
+tb:boilingPointC a owl:DatatypeProperty ;
+    rdfs:domain tb:Compound ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "boiling point C" .

@@ -1,0 +1,46 @@
+{
+  "id": "mini-inconsistent",
+  "version": "0.1.0",
+  "domain": "test",
+  "name": "Mini Inconsistent Cartridge",
+  "description": "Intentionally inconsistent ontology for reasoner rejection tests.",
+  "namespaces": {
+    "mini": "https://kcp.dev/mini-inconsistent#",
+    "kcp": "https://kcp.dev/schema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#"
+  },
+  "vocabulary": {
+    "class_count": 2,
+    "key_classes": ["acid", "base"],
+    "object_properties": [],
+    "data_properties": []
+  },
+  "reasoning": {
+    "owl_profile": "DL",
+    "reasoners": ["HermiT"],
+    "capabilities": ["consistency", "subsumption"],
+    "materialize_on_load": false
+  },
+  "representations": [],
+  "retrieval": {
+    "vector_index": false,
+    "embedding_model": null,
+    "indexed_fields": ["rdfs:label"]
+  },
+  "knowledge_building_contract": {
+    "writable": false,
+    "target_graph_pattern": "kcp:authored/{session_id}",
+    "allowed_predicates": [],
+    "forbidden": ["rdfs:subClassOf", "owl:equivalentClass"],
+    "validation_pipeline": ["owl_consistency"],
+    "provenance_required": true,
+    "min_confidence_to_query": 0.0
+  },
+  "summary_ref": "summary.md",
+  "provenance": {
+    "source": "hand-authored inconsistent fixture",
+    "license": "CC0-1.0",
+    "built_by": "kcp scaffold"
+  }
+}

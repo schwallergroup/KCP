@@ -1,0 +1,65 @@
+{
+  "id": "chebi-mini",
+  "version": "0.1.0",
+  "domain": "biomedical",
+  "name": "ChEBI Mini (Domain Contrast)",
+  "description": "Hand-curated ChEBI subset with richer OWL for biomedical vs chemistry reasoning contrast.",
+  "namespaces": {
+    "chebi": "http://purl.obolibrary.org/obo/",
+    "kcp": "https://kcp.dev/schema#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "mini": "https://kcp.dev/chebi-mini#"
+  },
+  "vocabulary": {
+    "class_count": 12,
+    "key_classes": ["chemical entity", "molecular entity", "organic molecule", "carboxylic acid", "role"],
+    "object_properties": [
+      {"iri": "mini:hasRole", "domain": "chemical entity", "range": "role"},
+      {"iri": "mini:hasPart", "domain": "molecular entity", "range": "molecular entity"},
+      {"iri": "mini:conjugateAcidOf", "domain": "molecular entity", "range": "molecular entity"}
+    ],
+    "data_properties": [
+      {"iri": "mini:smiles", "datatype": "xsd:string"},
+      {"iri": "mini:chebiId", "datatype": "xsd:string"}
+    ]
+  },
+  "reasoning": {
+    "owl_profile": "EL",
+    "reasoners": ["ELK"],
+    "capabilities": ["consistency", "subsumption"],
+    "materialize_on_load": false
+  },
+  "representations": [
+    {
+      "name": "SMILES",
+      "validator": "rdkit.canonicalize",
+      "property": "mini:smiles"
+    }
+  ],
+  "retrieval": {
+    "vector_index": false,
+    "embedding_model": null,
+    "indexed_fields": ["rdfs:label"]
+  },
+  "knowledge_building_contract": {
+    "writable": true,
+    "target_graph_pattern": "kcp:authored/{session_id}",
+    "allowed_predicates": [
+      "kcp:hasNote",
+      "kcp:relatedTo",
+      "rdf:type",
+      "rdfs:label"
+    ],
+    "forbidden": ["rdfs:subClassOf", "owl:equivalentClass"],
+    "validation_pipeline": ["shacl", "owl_consistency"],
+    "provenance_required": true,
+    "min_confidence_to_query": 0.0
+  },
+  "summary_ref": "summary.md",
+  "provenance": {
+    "source": "hand-subset of ChEBI (not full chebi.owl dump)",
+    "license": "CC-BY-4.0",
+    "built_by": "kcp phase-4"
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "$defs": {
+    "DataProperty": {
+      "additionalProperties": true,
+      "properties": {
+        "datatype": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Datatype"
+        },
+        "iri": {
+          "title": "Iri",
+          "type": "string"
+        }
+      },
+      "required": [
+        "iri"
+      ],
+      "title": "DataProperty",
+      "type": "object"
+    },
+    "KnowledgeBuildingContract": {
+      "additionalProperties": true,
+      "properties": {
+        "allowed_predicates": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Predicates",
+          "type": "array"
+        },
+        "forbidden": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Forbidden",
+          "type": "array"
+        },
+        "min_confidence_to_query": {
+          "default": 0.0,
+          "title": "Min Confidence To Query",
+          "type": "number"
+        },
+        "provenance_required": {
+          "default": true,
+          "title": "Provenance Required",
+          "type": "boolean"
+        },
+        "target_graph_pattern": {
+          "title": "Target Graph Pattern",
+          "type": "string"
+        },
+        "validation_pipeline": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Validation Pipeline",
+          "type": "array"
+        },
+        "writable": {
+          "default": true,
+          "title": "Writable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "target_graph_pattern"
+      ],
+      "title": "KnowledgeBuildingContract",
+      "type": "object"
+    },
+    "ObjectProperty": {
+      "additionalProperties": true,
+      "properties": {
+        "domain": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Domain"
+        },
+        "iri": {
+          "title": "Iri",
+          "type": "string"
+        },
+        "range": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Range"
+        }
+      },
+      "required": [
+        "iri"
+      ],
+      "title": "ObjectProperty",
+      "type": "object"
+    },
+    "ProvenanceMeta": {
+      "additionalProperties": true,
+      "properties": {
+        "built_by": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Built By"
+        },
+        "license": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "License"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source"
+        }
+      },
+      "title": "ProvenanceMeta",
+      "type": "object"
+    },
+    "Reasoning": {
+      "additionalProperties": true,
+      "properties": {
+        "capabilities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Capabilities",
+          "type": "array"
+        },
+        "materialize_on_load": {
+          "default": false,
+          "title": "Materialize On Load",
+          "type": "boolean"
+        },
+        "owl_profile": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Owl Profile"
+        },
+        "reasoners": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasoners",
+          "type": "array"
+        }
+      },
+      "title": "Reasoning",
+      "type": "object"
+    },
+    "Representation": {
+      "additionalProperties": true,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "property": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Property"
+        },
+        "validator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Validator"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "title": "Representation",
+      "type": "object"
+    },
+    "Retrieval": {
+      "additionalProperties": true,
+      "properties": {
+        "embedding_model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Embedding Model"
+        },
+        "indexed_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Indexed Fields",
+          "type": "array"
+        },
+        "vector_index": {
+          "default": false,
+          "title": "Vector Index",
+          "type": "boolean"
+        }
+      },
+      "title": "Retrieval",
+      "type": "object"
+    },
+    "Vocabulary": {
+      "additionalProperties": true,
+      "properties": {
+        "class_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Class Count"
+        },
+        "data_properties": {
+          "items": {
+            "$ref": "#/$defs/DataProperty"
+          },
+          "title": "Data Properties",
+          "type": "array"
+        },
+        "key_classes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Key Classes",
+          "type": "array"
+        },
+        "object_properties": {
+          "items": {
+            "$ref": "#/$defs/ObjectProperty"
+          },
+          "title": "Object Properties",
+          "type": "array"
+        }
+      },
+      "title": "Vocabulary",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "description": "Cartridge manifest (\u00a74.2).",
+  "properties": {
+    "description": {
+      "default": "",
+      "title": "Description",
+      "type": "string"
+    },
+    "domain": {
+      "title": "Domain",
+      "type": "string"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "knowledge_building_contract": {
+      "$ref": "#/$defs/KnowledgeBuildingContract"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "namespaces": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Namespaces",
+      "type": "object"
+    },
+    "provenance": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ProvenanceMeta"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "reasoning": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Reasoning"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "representations": {
+      "items": {
+        "$ref": "#/$defs/Representation"
+      },
+      "title": "Representations",
+      "type": "array"
+    },
+    "retrieval": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Retrieval"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "summary_ref": {
+      "default": "summary.md",
+      "title": "Summary Ref",
+      "type": "string"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "vocabulary": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Vocabulary"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    }
+  },
+  "required": [
+    "id",
+    "version",
+    "domain",
+    "name",
+    "knowledge_building_contract"
+  ],
+  "title": "Manifest",
+  "type": "object"
+}
