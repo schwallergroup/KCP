@@ -111,24 +111,3 @@ The shipped matrix is complete except for 160 Apertus cartridge episodes that en
 API error (Apertus often emits invalid native tool calls). They are graded as incorrect, and
 `kcp-bench run` would retry them.
 
-## Repository layout
-
-```
-src/kcp/            server, store, manifest, reasoner, tools/   the protocol
-src/kcp/builder/    kcp-builder: cartridges from OWL / ReactionClassifier / ChEBI
-src/kcp/eval/       LLM backbone, agent loop, scoring, identity graders
-src/kcp/datasets/   task-suite construction and validation
-src/kcp/bench/      kcp-bench: run, grade, figures, trace analysis
-cartridges/         chebi-acidbase, rxclass-core (+ small test fixtures)
-evals/tasks/        benchmark task suites;  evals/suites/  competency questions
-results/            raw outputs, graded CSVs, figures
-```
-
-## Development
-
-```bash
-make test   # pytest (offline; `pytest -m live` calls the configured API)
-make lint
-```
-
-
