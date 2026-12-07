@@ -131,12 +131,4 @@ make test   # pytest (offline; `pytest -m live` calls the configured API)
 make lint
 ```
 
-## Data and licences
-
-Code: MIT. Cartridges and tasks derive from
-[ChEBI](https://www.ebi.ac.uk/chebi/) (CC BY 4.0) and
-[ReactionClassifier](https://github.com/schwallergroup/ReactionClassifier) (MIT). The
-`mini-test`, `mini-inconsistent`, `chebi-mini` and `textbook-chem` cartridges are small
-hand-written test fixtures; `textbook-chem` uses invented entity names.
-=======
 
