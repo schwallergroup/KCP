@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Knowledge Cartridge Protocol (KCP)
 
 A **knowledge cartridge** is a portable, typed package of curated domain knowledge
@@ -137,3 +138,6 @@ Code: MIT. Cartridges and tasks derive from
 [ReactionClassifier](https://github.com/schwallergroup/ReactionClassifier) (MIT). The
 `mini-test`, `mini-inconsistent`, `chebi-mini` and `textbook-chem` cartridges are small
 hand-written test fixtures; `textbook-chem` uses invented entity names.
+=======
+# KCP
+>>>>>>> origin/main
